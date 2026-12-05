@@ -1,0 +1,139 @@
+rank,team,sos,remaining,remaining_rank,left
+1,Texas,11.61,27.79,1,1
+2,Arkansas,10.52,,,0
+3,Oklahoma,8.92,,,0
+4,Florida,7.92,,,0
+5,Ole Miss,7.89,,,0
+6,Texas A&M,7.63,,,0
+7,Kentucky,7.59,,,0
+8,Michigan State,7.51,,,0
+9,Auburn,7.42,,,0
+10,Ohio State,7.29,,,0
+11,Oregon,7.22,,,0
+12,LSU,7.2,,,0
+13,Purdue,7.15,,,0
+14,Vanderbilt,6.88,,,0
+15,Mississippi State,6.38,,,0
+16,Missouri,6.26,,,0
+17,Alabama,6.19,,,0
+18,USC,6.14,,,0
+19,South Carolina,5.82,,,0
+20,Michigan,5.51,,,0
+21,Illinois,5.44,,,0
+22,Tennessee,5.27,,,0
+23,Georgia Tech,4.44,,,0
+24,Georgia,4.38,24.87,2,1
+25,Baylor,4.37,,,0
+26,Colorado,4.12,,,0
+27,Maryland,4.01,,,0
+28,North Carolina,3.94,,,0
+29,TCU,3.75,,,0
+30,Houston,3.59,,,0
+31,West Virginia,3.57,,,0
+32,Minnesota,3.34,,,0
+33,Cincinnati,3.3,,,0
+34,Kansas,3.29,,,0
+35,Oklahoma State,3.18,,,0
+36,UCF,3.15,,,0
+37,Iowa State,3.14,,,0
+38,Utah,3.13,,,0
+39,Arizona State,3.12,,,0
+40,BYU,3.04,,,0
+41,Washington,2.74,,,0
+42,Nebraska,2.73,,,0
+43,Northwestern,2.57,,,0
+44,Rutgers,2.52,,,0
+45,Notre Dame,2.51,,,0
+46,Clemson,2.51,,,0
+47,Florida State,2.26,,,0
+48,UCLA,2.05,14.39,6,1
+49,Iowa,2.03,,,0
+50,Texas Tech,1.96,,,0
+51,Indiana,1.65,14.65,5,1
+52,Stanford,1.62,,,0
+53,Louisville,1.37,,,0
+54,Wisconsin,1.36,,,0
+55,Boston College,0.97,,,0
+56,Syracuse,0.95,,,0
+57,Miami,0.95,17.04,4,1
+58,Kansas State,0.87,,,0
+59,Arizona,0.63,,,0
+60,Penn State,0.5,,,0
+61,Duke,0.29,,,0
+62,California,0.05,,,0
+63,NC State,-0.51,,,0
+64,Pittsburgh,-0.66,,,0
+65,Colorado State,-1.06,,,0
+66,SMU,-1.15,,,0
+67,Virginia,-1.5,,,0
+68,San Diego State,-1.76,,,0
+69,Navy,-1.95,-8.32,11,1
+70,Texas State,-1.99,,,0
+71,Utah State,-2.04,,,0
+72,Washington State,-2.22,,,0
+73,Wake Forest,-2.84,19.61,3,1
+74,UTSA,-2.94,3.34,9,1
+75,Virginia Tech,-3.0,,,0
+76,Rice,-3.06,,,0
+77,Charlotte,-3.15,,,0
+78,Fresno State,-3.19,,,0
+79,North Texas,-3.32,5.0,7,1
+80,Tulane,-3.65,,,0
+81,Oregon State,-4.25,,,0
+82,UTEP,-4.39,,,0
+83,Boise State,-4.55,,,0
+84,Western Kentucky,-4.89,,,0
+85,Florida Atlantic,-5.27,,,0
+86,Coastal Carolina,-5.28,,,0
+87,Georgia Southern,-5.68,,,0
+88,Louisiana Tech,-5.7,,,0
+89,Temple,-5.7,,,0
+90,Army,-5.76,-1.71,10,1
+91,UNLV,-5.76,,,0
+92,Northern Illinois,-5.78,,,0
+93,Tulsa,-5.85,,,0
+94,Old Dominion,-5.9,,,0
+95,UAB,-6.1,,,0
+96,Ball State,-6.33,,,0
+97,UConn,-6.43,,,0
+98,Troy,-6.45,,,0
+99,Sam Houston,-6.6,,,0
+100,East Carolina,-7.04,,,0
+101,Southern Miss,-7.05,,,0
+102,San José State,-7.18,,,0
+103,Kennesaw State,-7.38,,,0
+104,Nevada,-7.41,,,0
+105,James Madison,-7.51,,,0
+106,Missouri State,-7.59,,,0
+107,New Mexico,-7.63,,,0
+108,New Mexico State,-7.79,,,0
+109,Air Force,-7.81,,,0
+110,Georgia State,-7.84,,,0
+111,UL Monroe,-7.93,,,0
+112,Hawai'i,-7.98,,,0
+113,Delaware,-8.04,,,0
+114,Memphis,-8.11,,,0
+115,South Florida,-8.14,,,0
+116,Middle Tennessee,-8.17,,,0
+117,Jacksonville State,-8.21,,,0
+118,Kent State,-8.24,,,0
+119,Arkansas State,-8.25,,,0
+120,Marshall,-8.31,,,0
+121,Central Michigan,-8.49,,,0
+122,Akron,-8.59,,,0
+123,Bowling Green,-8.79,,,0
+124,South Alabama,-8.99,,,0
+125,App State,-9.07,,,0
+126,North Dakota State,-9.08,,,0
+127,Wyoming,-9.1,,,0
+128,Florida International,-9.31,,,0
+129,Western Michigan,-9.35,,,0
+130,Louisiana,-9.56,,,0
+131,Eastern Michigan,-9.58,,,0
+132,Miami (OH),-10.15,,,0
+133,Ohio,-10.31,,,0
+134,Liberty,-11.08,,,0
+135,Buffalo,-11.25,4.05,8,1
+136,Sacramento State,-11.38,,,0
+137,Toledo,-11.73,-9.2,12,1
+138,Massachusetts,-12.92,,,0

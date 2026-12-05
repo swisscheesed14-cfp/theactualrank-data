@@ -1,0 +1,26 @@
+rank,prev_rank,team,record,conference,sos,best_win
+1,1,Utah,12-0,Big 12,0.61,BYU
+2,2,Georgia,11-1,SEC,0.96,Alabama
+3,3,Texas,10-2,SEC,1.56,Tennessee
+4,4,Notre Dame,11-1,FBS Independents,0.41,Miami
+5,5,Miami,11-1,ACC,0.73,Wake Forest
+6,7,Tennessee,10-2,SEC,0.96,Alabama
+7,8,Texas Tech,11-1,Big 12,0.27,Houston
+8,10,BYU,10-2,Big 12,0.81,Notre Dame
+9,11,Wake Forest,11-1,ACC,0.11,Louisville
+10,14,Iowa,10-2,Big Ten,0.37,Washington
+11,6,Alabama,9-3,SEC,1.1,Kentucky
+12,13,Indiana,10-2,Big Ten,0.48,USC
+13,21,USC,9-3,Big Ten,0.79,UCLA
+14,9,UCLA,10-2,Big Ten,0.21,Oregon
+15,18,Oklahoma,8-4,SEC,1.24,Texas
+16,15,Florida,8-4,SEC,1.75,Texas
+17,16,Ole Miss,8-4,SEC,1.48,Auburn
+18,25,Auburn,8-4,SEC,1.33,Georgia
+19,20,Kentucky,8-4,SEC,1.45,Oklahoma
+20,17,Houston,9-3,Big 12,0.9,Oklahoma State
+21,37,Washington,8-4,Big Ten,0.77,Indiana
+22,29,Oklahoma State,8-4,Big 12,0.54,Oregon
+23,12,Oregon,8-4,Big Ten,1.4,USC
+24,23,Ohio State,8-4,Big Ten,0.83,Iowa
+25,24,UTSA,10-2,American Athletic,-0.06,North Texas

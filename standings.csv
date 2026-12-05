@@ -1,0 +1,137 @@
+conference,division,place,team,conf_w,conf_l,w,l,games_back,conf_left
+ACC,,1,Miami,9,0,11,1,0.0,0
+ACC,,2,Wake Forest,8,1,11,1,1.0,0
+ACC,,3,Louisville,7,2,8,4,2.0,0
+ACC,,4,Clemson,5,3,8,4,3.5,0
+ACC,,5,Stanford,5,4,7,5,4.0,0
+ACC,,6,SMU,5,4,7,5,4.0,0
+ACC,,7,Virginia,5,4,7,5,4.0,0
+ACC,,8,Duke,4,5,7,5,5.0,0
+ACC,,9,Florida State,3,5,5,7,5.5,0
+ACC,,10,North Carolina,3,5,6,6,5.5,0
+ACC,,11,Boston College,3,5,5,7,5.5,0
+ACC,,12,California,3,6,4,8,6.0,0
+ACC,,13,Pittsburgh,3,6,6,6,6.0,0
+ACC,,14,NC State,3,6,5,7,6.0,0
+ACC,,15,Syracuse,3,6,5,7,6.0,0
+ACC,,16,Virginia Tech,3,6,6,6,6.0,0
+ACC,,17,Georgia Tech,2,6,3,9,6.5,0
+American Athletic,,1,UTSA,7,1,10,2,0.0,0
+American Athletic,,2,North Texas,6,2,8,4,1.0,0
+American Athletic,,3,Memphis,5,3,8,4,2.0,0
+American Athletic,,4,Florida Atlantic,5,3,8,4,2.0,0
+American Athletic,,5,East Carolina,5,3,7,5,2.0,0
+American Athletic,,6,Army,5,3,6,5,2.0,0
+American Athletic,,7,UAB,4,4,6,6,3.0,0
+American Athletic,,8,Tulsa,4,4,7,5,3.0,0
+American Athletic,,9,Navy,4,4,5,6,3.0,0
+American Athletic,,10,Tulane,4,4,6,6,3.0,0
+American Athletic,,11,South Florida,3,5,7,5,4.0,0
+American Athletic,,12,Temple,2,6,3,9,5.0,0
+American Athletic,,13,Rice,1,7,2,10,6.0,0
+American Athletic,,14,Charlotte,1,7,1,11,6.0,0
+Big 12,,1,Utah,9,0,13,0,0.0,0
+Big 12,,2,Texas Tech,8,1,11,2,1.0,0
+Big 12,,3,BYU,7,2,10,2,2.0,0
+Big 12,,4,Houston,6,3,9,3,3.0,0
+Big 12,,5,Arizona,6,3,9,3,3.0,0
+Big 12,,6,Oklahoma State,6,3,8,4,3.0,0
+Big 12,,7,Baylor,4,5,6,6,5.0,0
+Big 12,,8,Arizona State,4,5,6,6,5.0,0
+Big 12,,9,UCF,4,5,6,6,5.0,0
+Big 12,,10,Iowa State,4,5,6,6,5.0,0
+Big 12,,11,Cincinnati,3,6,6,6,6.0,0
+Big 12,,12,TCU,3,6,5,7,6.0,0
+Big 12,,13,Colorado,3,6,5,7,6.0,0
+Big 12,,14,Kansas,2,7,4,8,7.0,0
+Big 12,,15,West Virginia,2,7,5,7,7.0,0
+Big 12,,16,Kansas State,1,8,4,8,8.0,0
+Big Ten,,1,Iowa,7,2,10,2,0.0,0
+Big Ten,,2,Indiana,7,2,10,2,0.0,0
+Big Ten,,3,UCLA,7,2,10,2,0.0,0
+Big Ten,,4,Oregon,6,3,8,4,1.0,0
+Big Ten,,5,Wisconsin,6,3,8,4,1.0,0
+Big Ten,,6,USC,6,3,9,3,1.0,0
+Big Ten,,7,Ohio State,6,3,8,4,1.0,0
+Big Ten,,8,Washington,5,4,8,4,2.0,0
+Big Ten,,9,Northwestern,4,5,7,5,3.0,0
+Big Ten,,10,Illinois,4,5,6,6,3.0,0
+Big Ten,,11,Penn State,4,5,7,5,3.0,0
+Big Ten,,12,Minnesota,4,5,6,6,3.0,0
+Big Ten,,13,Nebraska,4,5,7,5,3.0,0
+Big Ten,,14,Michigan,3,6,6,6,4.0,0
+Big Ten,,15,Michigan State,2,7,4,8,5.0,0
+Big Ten,,16,Maryland,2,7,4,8,5.0,0
+Big Ten,,17,Rutgers,2,7,3,9,5.0,0
+Big Ten,,18,Purdue,2,7,3,9,5.0,0
+Conference USA,,1,Liberty,8,0,11,2,0.0,0
+Conference USA,,2,Jacksonville State,7,1,10,3,1.0,0
+Conference USA,,3,Kennesaw State,5,3,6,6,3.0,0
+Conference USA,,4,Middle Tennessee,5,3,7,5,3.0,0
+Conference USA,,5,Delaware,4,4,6,6,4.0,0
+Conference USA,,6,Florida International,3,5,5,7,5.0,0
+Conference USA,,7,Western Kentucky,3,5,4,8,5.0,0
+Conference USA,,8,Missouri State,3,5,4,8,5.0,0
+Conference USA,,9,New Mexico State,2,6,3,9,6.0,0
+Conference USA,,10,Sam Houston,0,8,1,11,8.0,0
+Mid-American,,1,Buffalo,7,1,9,3,0.0,0
+Mid-American,,2,Toledo,7,1,10,2,0.0,0
+Mid-American,,3,Miami (OH),6,2,8,4,1.0,0
+Mid-American,,4,Western Michigan,6,2,8,4,1.0,0
+Mid-American,,5,Ohio,6,2,8,4,1.0,0
+Mid-American,,6,Central Michigan,4,4,6,6,3.0,0
+Mid-American,,7,Eastern Michigan,4,4,5,7,3.0,0
+Mid-American,,8,Massachusetts,3,5,6,6,4.0,0
+Mid-American,,9,Bowling Green,3,5,3,9,4.0,0
+Mid-American,,10,Kent State,2,6,3,9,5.0,0
+Mid-American,,11,Ball State,2,6,3,9,5.0,0
+Mid-American,,12,Akron,1,7,2,10,6.0,0
+Mid-American,,13,Sacramento State,1,7,2,10,6.0,0
+Mountain West,,1,New Mexico,7,1,11,2,0.0,0
+Mountain West,,2,North Dakota State,6,2,10,3,1.0,0
+Mountain West,,3,UNLV,6,2,8,4,1.0,0
+Mountain West,,4,Wyoming,6,2,7,5,1.0,0
+Mountain West,,5,Air Force,5,3,9,3,2.0,0
+Mountain West,,6,Nevada,4,4,5,7,3.0,0
+Mountain West,,7,San José State,3,5,5,8,4.0,0
+Mountain West,,8,Hawai'i,2,6,4,8,5.0,0
+Mountain West,,9,Northern Illinois,1,7,1,11,6.0,0
+Mountain West,,10,UTEP,0,8,1,11,7.0,0
+Pac-12,,1,Boise State,6,1,11,2,0.0,0
+Pac-12,,2,San Diego State,5,2,6,7,1.0,0
+Pac-12,,3,Texas State,5,2,7,5,1.0,0
+Pac-12,,4,Oregon State,4,3,7,5,2.0,0
+Pac-12,,5,Utah State,3,4,5,7,3.0,0
+Pac-12,,6,Fresno State,3,4,6,6,3.0,0
+Pac-12,,7,Washington State,1,6,3,9,5.0,0
+Pac-12,,8,Colorado State,1,6,3,9,5.0,0
+SEC,,1,Georgia,8,1,11,1,0.0,0
+SEC,,2,Texas,7,2,10,2,1.0,0
+SEC,,3,Tennessee,7,2,10,2,1.0,0
+SEC,,4,Alabama,6,3,9,3,2.0,0
+SEC,,5,Oklahoma,6,3,8,4,2.0,0
+SEC,,6,Florida,5,4,8,4,3.0,0
+SEC,,7,Ole Miss,5,4,8,4,3.0,0
+SEC,,8,Kentucky,5,4,8,4,3.0,0
+SEC,,9,Auburn,5,4,8,4,3.0,0
+SEC,,10,LSU,4,5,7,5,4.0,0
+SEC,,11,Missouri,4,5,7,5,4.0,0
+SEC,,12,South Carolina,4,5,6,6,4.0,0
+SEC,,13,Mississippi State,2,7,5,7,6.0,0
+SEC,,14,Arkansas,2,7,4,8,6.0,0
+SEC,,15,Texas A&M,1,8,4,8,7.0,0
+SEC,,16,Vanderbilt,1,8,4,8,7.0,0
+Sun Belt,East,1,Georgia Southern,7,1,9,4,0.0,0
+Sun Belt,East,2,James Madison,6,2,9,3,1.0,0
+Sun Belt,East,3,App State,4,4,7,5,3.0,0
+Sun Belt,East,4,Marshall,4,4,7,5,3.0,0
+Sun Belt,East,5,Coastal Carolina,3,5,4,8,4.0,0
+Sun Belt,East,6,Georgia State,2,6,5,7,5.0,0
+Sun Belt,East,7,Old Dominion,2,6,3,9,5.0,0
+Sun Belt,West,1,Louisiana Tech,7,1,9,4,0.0,0
+Sun Belt,West,2,Louisiana,6,2,9,3,1.0,0
+Sun Belt,West,3,South Alabama,5,3,7,5,2.0,0
+Sun Belt,West,4,Arkansas State,3,5,5,7,4.0,0
+Sun Belt,West,5,Southern Miss,3,5,4,8,4.0,0
+Sun Belt,West,6,UL Monroe,2,6,2,10,5.0,0
+Sun Belt,West,7,Troy,2,6,4,8,5.0,0

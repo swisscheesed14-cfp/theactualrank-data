@@ -1,0 +1,366 @@
+rank,prev_rank,team,conference,record,conf_record,sor,q1,q2,q3,q4,best_win,power_rank,d1_games
+1,1,Houston,Big 12,8-0,0-0,1.42,2-0,2-0,2-0,2-0,Kansas,1,8
+2,5,Pittsburgh,ACC,9-0,0-0,1.05,1-0,4-0,1-0,3-0,Missouri,32,9
+3,3,Tennessee,SEC,8-0,0-0,1.02,2-0,2-0,0-0,4-0,Michigan State,6,8
+4,10,Texas,SEC,9-0,0-0,0.99,3-0,1-0,0-0,5-0,Louisville,14,9
+5,6,Vanderbilt,SEC,8-0,0-0,0.88,2-0,1-0,1-0,4-0,Ohio State,5,8
+6,8,Michigan State,Big Ten,6-1,1-0,0.73,2-1,1-0,0-0,3-0,Duke,7,7
+7,9,Indiana,Big Ten,9-0,1-0,0.71,1-0,2-0,2-0,4-0,Arkansas,21,9
+8,2,Florida,SEC,7-2,0-0,0.67,3-2,1-0,0-0,3-0,Miami,10,9
+9,7,Kansas,Big 12,7-1,0-0,0.63,2-1,1-0,3-0,1-0,West Virginia,2,8
+10,13,High Point,Big South,7-0,0-0,0.59,1-0,0-0,4-0,2-0,Saint Louis,25,7
+11,11,Gonzaga,Pac-12,5-0,0-0,0.52,1-0,1-0,2-0,0-0,Baylor,13,4
+12,15,Arizona,Big 12,7-1,0-0,0.45,2-1,2-0,0-0,3-0,UConn,11,8
+13,20,USC,Big Ten,8-1,1-0,0.43,1-1,2-0,1-0,4-0,Wichita State,18,9
+14,19,St. John's,Big East,8-1,0-0,0.42,1-1,2-0,2-0,3-0,Iowa State,12,9
+15,24,Texas A&M,SEC,7-1,0-0,0.41,2-0,2-1,0-0,3-0,Oklahoma State,29,8
+16,17,Illinois,Big Ten,6-1,0-0,0.41,1-1,0-0,2-0,3-0,Duke,3,7
+17,35,Ole Miss,SEC,6-1,0-0,0.38,2-1,0-0,1-0,3-0,BYU,30,7
+18,45,Duke,ACC,5-2,0-0,0.36,2-2,0-0,1-0,2-0,Florida,4,7
+19,64,Kentucky,SEC,5-1,0-0,0.36,1-1,0-0,1-0,3-0,Virginia,41,6
+20,21,BYU,Big 12,6-1,0-0,0.35,1-1,2-0,2-0,1-0,Ohio State,34,7
+21,22,Oregon State,Pac-12,7-0,0-0,0.35,0-0,2-0,0-0,5-0,Oregon,83,7
+22,4,Virginia,ACC,8-1,0-0,0.35,1-0,2-1,1-0,4-0,Arkansas,15,9
+23,31,LSU,SEC,6-0,0-0,0.32,0-0,1-0,2-0,3-0,Arizona State,88,6
+24,32,UCLA,Big Ten,7-1,1-0,0.31,1-1,1-0,2-0,3-0,Arizona,36,8
+25,12,Louisville,ACC,5-2,0-0,0.3,3-2,0-0,0-0,2-0,St. John's,27,7
+26,25,Seton Hall,Big East,5-0,0-0,0.3,0-0,1-0,1-0,3-0,Wisconsin,63,5
+27,26,Texas Tech,Big 12,5-1,0-0,0.29,1-1,1-0,0-0,3-0,Illinois,22,6
+28,51,South Carolina,SEC,6-1,0-0,0.27,1-1,1-0,0-0,4-0,NC State,74,7
+29,16,Notre Dame,ACC,8-2,0-0,0.26,1-2,2-0,0-0,5-0,Auburn,62,10
+30,28,Miami (OH),MAC,5-0,1-0,0.26,0-0,2-0,0-0,2-0,James Madison,84,4
+31,23,Minnesota,Big Ten,6-2,0-1,0.25,2-1,0-1,1-0,3-0,Cincinnati,48,8
+32,27,Memphis,American,6-2,0-0,0.25,2-1,1-0,1-1,2-0,Iowa State,50,8
+33,34,Cincinnati,Big 12,8-1,0-0,0.25,0-0,3-1,1-0,4-0,Georgia,9,9
+34,29,West Virginia,Big 12,6-2,0-0,0.24,1-2,1-0,0-0,4-0,Auburn,26,8
+35,18,Grand Canyon,Mountain West,7-1,0-0,0.24,1-1,1-0,0-0,5-0,Saint Louis,43,8
+36,14,Nebraska,Big Ten,7-1,0-1,0.21,0-0,3-1,0-0,4-0,Providence,16,8
+37,36,UC Santa Barbara,Big West,6-0,0-0,0.21,0-0,1-0,1-0,2-0,Nevada,58,4
+38,40,Texas State,Pac-12,10-0,0-0,0.2,0-0,0-0,3-0,6-0,McNeese,57,9
+39,37,Utah State,Pac-12,5-1,0-0,0.19,1-1,0-0,1-0,3-0,USC,19,6
+40,46,Samford,SoCon,6-0,0-0,0.19,0-0,0-0,2-0,2-0,Georgia Tech,138,4
+41,39,VCU,A-10,6-1,0-0,0.19,0-0,3-1,0-0,3-0,Santa Clara,52,7
+42,41,DePaul,Big East,6-1,0-0,0.18,0-1,2-0,0-0,4-0,South Florida,60,7
+43,43,Xavier,Big East,6-1,0-0,0.16,1-1,0-0,0-0,5-0,Texas A&M,54,7
+44,42,Creighton,Big East,6-2,0-0,0.16,2-1,1-0,0-1,3-0,Michigan,47,8
+45,48,Murray State,MVC,7-1,0-0,0.14,0-1,1-0,2-0,4-0,Wisconsin,71,8
+46,47,San Diego State,Pac-12,5-1,0-0,0.12,0-1,1-0,1-0,3-0,Maryland,79,6
+47,62,Oklahoma State,Big 12,6-2,0-0,0.11,0-2,2-0,1-0,3-0,Grand Canyon,28,8
+48,49,TCU,Big 12,4-2,0-0,0.11,2-2,0-0,0-0,2-0,Miami,55,6
+49,30,Virginia Tech,ACC,7-2,0-0,0.11,1-2,0-0,3-0,3-0,Iowa,61,9
+50,66,Miami,ACC,6-2,0-0,0.11,1-1,1-1,0-0,4-0,Michigan,8,8
+51,107,Ohio State,Big Ten,6-2,1-0,0.11,1-2,0-0,1-0,4-0,Nebraska,33,8
+52,56,California,ACC,6-2,0-0,0.11,1-2,0-0,1-0,3-0,Minnesota,78,7
+53,65,Georgia,SEC,6-2,0-0,0.09,1-1,0-1,1-0,4-0,North Carolina,69,8
+54,50,Boise State,Pac-12,6-1,0-0,0.09,0-1,0-0,2-0,3-0,Butler,76,6
+55,57,Mississippi State,SEC,5-1,0-0,0.09,0-0,1-1,2-0,2-0,UCF,59,6
+56,53,Santa Clara,WCC,8-2,0-0,0.09,0-0,3-2,1-0,4-0,New Mexico,81,10
+57,52,New Mexico,Mountain West,4-1,0-0,0.09,1-0,0-1,0-0,3-0,Utah State,56,5
+58,55,Saint Mary's,WCC,6-2,0-0,0.09,1-1,0-1,1-0,3-0,UCLA,46,7
+59,113,Syracuse,ACC,5-2,0-0,0.08,0-2,1-0,0-0,4-0,Oklahoma,65,7
+60,58,Wichita State,American,6-1,0-0,0.08,0-1,0-0,1-0,4-0,Loyola Chicago,44,6
+61,59,Georgetown,Big East,6-2,0-0,0.07,0-2,1-0,1-0,4-0,Maryland,98,8
+62,44,Boston College,ACC,7-2,0-0,0.07,0-2,1-0,2-0,4-0,UCF,82,9
+63,33,NC State,ACC,6-1,0-0,0.07,0-0,1-1,0-0,5-0,Murray State,35,7
+64,85,Auburn,SEC,5-2,0-0,0.06,0-1,1-1,2-0,2-0,UNLV,20,7
+65,67,Nevada,Mountain West,6-2,0-0,0.06,1-1,1-0,0-1,4-0,Saint Mary's,70,8
+66,61,Utah Valley,Big West,4-1,0-0,0.06,1-0,0-0,1-1,1-0,Nevada,125,4
+67,38,Stephen F. Austin,Southland,5-1,0-0,0.06,0-0,0-1,3-0,1-0,Utah Valley,121,5
+68,74,Tennessee Tech,SoCon,7-2,0-0,0.06,0-2,0-0,2-0,3-0,Western Kentucky,112,7
+69,69,Colorado State,Pac-12,5-2,0-0,0.05,0-1,0-1,2-0,3-0,Montana State,95,7
+70,79,Villanova,Big East,6-3,0-0,0.05,0-2,1-1,1-0,4-0,Michigan,66,9
+71,68,Saint Joseph's,A-10,5-1,0-0,0.05,1-0,0-0,1-1,2-0,South Florida,129,5
+72,158,Arkansas,SEC,3-3,0-0,0.05,1-3,0-0,0-0,2-0,North Carolina,24,6
+73,76,Charlotte,American,7-2,0-0,0.04,0-0,1-1,3-1,3-0,Davidson,106,9
+74,75,San Diego,WCC,4-1,0-0,0.04,0-1,0-0,1-0,2-0,Fordham,126,4
+75,72,St. Bonaventure,A-10,6-1,0-0,0.04,0-0,0-0,3-0,3-1,Wright State,127,7
+76,73,Saint Louis,A-10,5-3,0-0,0.04,1-3,1-0,0-0,3-0,Missouri,49,8
+77,70,Florida State,ACC,7-2,0-0,0.04,0-2,0-0,0-0,7-0,Troy,39,9
+78,71,Alabama,SEC,4-2,0-0,0.03,0-2,0-0,3-0,1-0,Kansas State,40,6
+79,78,Baylor,Big 12,5-3,0-0,0.03,1-2,0-1,0-0,4-0,Alabama,42,8
+80,120,Wisconsin,Big Ten,5-2,1-0,0.03,0-0,1-2,1-0,3-0,Northwestern,68,7
+81,162,Iowa,Big Ten,3-2,1-0,0.03,1-1,0-1,0-0,2-0,Purdue,37,5
+82,81,Providence,Big East,5-3,0-0,0.03,0-3,1-0,0-0,4-0,VCU,73,8
+83,90,Old Dominion,Sun Belt,5-2,0-0,0.03,0-2,0-0,1-0,3-0,Western Michigan,147,6
+84,54,Missouri,SEC,6-2,0-0,0.03,0-1,1-1,0-0,5-0,Marquette,45,8
+85,82,Michigan,Big Ten,5-3,0-0,0.03,0-3,1-0,2-0,2-0,Marquette,31,8
+86,108,Florida Atlantic,American,5-1,0-0,0.03,0-0,0-0,2-1,3-0,William & Mary,113,6
+87,91,UCF,Big 12,5-2,0-0,0.03,0-0,1-2,0-0,4-0,Georgia,80,7
+88,97,Western Kentucky,CUSA,6-3,0-0,0.03,0-1,1-2,1-0,2-0,George Washington,99,7
+89,101,Western Michigan,MAC,7-1,1-0,0.02,0-0,0-0,0-1,5-0,Buffalo,104,6
+90,93,Fairleigh Dickinson,NEC,5-2,0-0,0.02,0-1,0-1,0-0,4-0,Iona,281,6
+91,95,Davidson,A-10,7-2,0-0,0.02,0-0,2-0,1-2,4-0,Florida Atlantic,85,9
+92,123,UNC Wilmington,CAA,5-1,0-0,0.02,0-0,0-0,3-0,1-1,Princeton,117,5
+93,63,Wake Forest,ACC,4-3,0-0,0.02,0-2,1-1,0-0,3-0,Mississippi State,96,7
+94,94,Iowa State,Big 12,4-3,0-0,0.02,0-3,1-0,0-0,3-0,San Diego State,17,7
+95,77,George Mason,A-10,5-1,0-0,0.02,0-1,0-0,0-0,5-0,Longwood,90,6
+96,100,South Florida,American,5-2,0-0,0.02,1-1,0-0,0-1,4-0,Saint Louis,38,7
+97,96,Arkansas State,Sun Belt,7-1,0-0,0.02,0-0,0-0,1-1,5-0,Toledo,158,7
+98,117,Portland,WCC,5-2,0-0,0.02,1-1,0-0,2-0,0-1,Colorado,181,5
+99,98,Siena,Metro,4-2,0-0,0.02,0-1,1-0,1-0,2-1,Dayton,167,6
+100,99,Duquesne,A-10,6-2,0-0,0.02,0-1,0-1,2-0,3-0,Washington State,137,7
+101,60,Boston University,Patriot,6-2,0-0,0.02,0-0,0-2,2-0,3-0,Northeastern,168,7
+102,114,Colorado,Big 12,4-2,0-0,0.02,0-1,1-0,2-0,1-1,Stanford,75,6
+103,105,Rhode Island,A-10,7-1,0-0,0.02,0-0,0-0,2-1,4-0,Princeton,114,7
+104,83,Rutgers,Big Ten,5-3,0-1,0.02,0-2,0-1,1-0,4-0,UNLV,67,8
+105,86,Washington,Big Ten,6-3,0-1,0.02,0-2,0-1,2-0,3-0,Clemson,100,8
+106,103,App State,Sun Belt,7-3,0-0,0.02,0-1,1-0,2-2,2-0,Akron,148,8
+107,104,Central Arkansas,UAC,3-2,0-0,0.01,0-2,0-0,0-0,2-0,Oral Roberts,128,4
+108,84,UTEP,Mountain West,6-2,0-0,0.01,0-1,0-0,3-0,3-1,Charleston,141,8
+109,80,American University,Patriot,6-3,0-0,0.01,0-1,0-2,2-0,3-0,Towson,139,8
+110,118,Illinois State,MVC,5-3,0-0,0.01,0-2,1-1,0-0,2-0,Tulsa,87,6
+111,147,UNLV,Mountain West,3-3,0-0,0.01,0-2,0-1,1-0,2-0,San Francisco,109,6
+112,115,Cal State Fullerton,Big West,2-2,0-0,0.01,0-1,0-1,1-0,0-0,Portland State,143,3
+113,145,SMU,ACC,5-2,0-0,0.01,0-1,0-1,1-0,4-0,Stephen F. Austin,111,7
+114,116,Cal State Bakersfield,Big West,4-1,0-0,0.01,0-0,0-0,0-1,3-0,North Dakota State,234,4
+115,111,Columbia,Ivy,5-2,0-0,0.01,0-1,1-0,0-0,3-1,Northwestern,122,6
+116,136,Fordham,A-10,7-2,0-0,0.01,0-1,0-0,0-1,5-0,Boston University,124,7
+117,106,Stanford,ACC,5-3,0-0,0.01,0-2,0-1,1-0,4-0,UC Irvine,72,8
+118,124,Butler,Big East,6-3,0-0,0.01,0-1,0-2,0-0,6-0,Bellarmine,86,9
+119,119,Tulsa,American,6-2,0-0,0.01,0-0,0-2,1-0,3-0,Western Kentucky,93,6
+120,128,Eastern Michigan,MAC,5-2,1-0,0.01,0-1,0-0,1-1,3-0,Kennesaw State,191,6
+121,127,Bellarmine,ASUN,5-4,0-0,0.01,0-2,0-2,2-0,2-0,Northern Kentucky,204,8
+122,138,UT Martin,OVC,6-2,0-0,0.01,0-0,0-0,3-2,1-0,Arkansas State,154,6
+123,125,Penn State,Big Ten,6-2,0-0,0.01,0-2,0-0,0-0,6-0,Chattanooga,107,8
+124,133,Wyoming,Mountain West,5-2,0-0,0.01,0-1,0-0,2-0,2-1,Duquesne,97,6
+125,112,Oregon,Big Ten,4-4,0-1,0.01,0-3,1-1,0-0,3-0,Maryland,77,8
+126,126,Delaware,CUSA,5-2,0-0,0.01,0-1,0-0,2-1,1-0,Colgate,196,5
+127,102,North Carolina,ACC,4-3,0-0,0.01,0-2,0-1,1-0,3-0,Wyoming,51,7
+128,134,Queens University,ASUN,3-3,0-0,0.01,0-2,0-0,1-1,2-0,Loyola Marymount,142,6
+129,109,North Alabama,UAC,5-3,0-0,0.01,0-2,0-1,1-0,1-0,UC Davis,293,5
+130,132,Wright State,Horizon,4-2,0-0,0.01,0-0,0-0,2-2,1-0,Akron,116,5
+131,149,Richmond,A-10,6-3,0-0,0.01,0-1,0-1,3-1,2-0,Liberty,118,8
+132,87,James Madison,Sun Belt,5-3,0-0,0.01,0-1,0-0,3-2,2-0,Towson,120,8
+133,140,Arizona State,Big 12,4-2,0-0,0.01,0-0,0-2,0-0,4-0,East Tennessee State,92,6
+134,135,Lafayette,Patriot,5-1,0-0,0.01,0-0,0-1,0-0,3-0,Binghamton,244,4
+135,167,Houston Christian,Southland,6-1,0-0,0.01,0-0,0-0,0-0,5-1,South Dakota,189,6
+136,88,Furman,SoCon,5-2,0-0,0.01,0-0,0-0,2-2,2-0,Elon,123,6
+137,137,McNeese,Southland,3-2,0-0,0.0,0-1,0-1,1-0,0-0,UAB,131,3
+138,141,Lamar,Southland,5-1,0-0,0.0,0-0,0-0,0-1,3-0,Robert Morris,132,4
+139,152,UConn,Big East,3-2,0-0,0.0,0-2,0-0,0-0,3-0,Wagner,23,5
+140,142,Liberty,CUSA,3-3,0-0,0.0,0-1,0-0,2-2,1-0,Rhode Island,134,6
+141,143,William & Mary,CAA,7-3,0-0,0.0,0-1,0-2,1-0,3-0,Bowling Green,152,7
+142,144,East Texas A&M,Southland,3-3,0-0,0.0,0-0,1-2,1-0,0-1,Oklahoma,289,5
+143,195,Montana State,Big Sky,3-4,0-0,0.0,0-3,0-1,0-0,2-0,Cal Poly,102,6
+144,166,Princeton,Ivy,6-3,0-0,0.0,0-0,0-2,1-1,4-0,Liberty,145,8
+145,146,North Texas,American,3-2,0-0,0.0,0-0,0-0,2-2,0-0,McNeese,115,4
+146,150,Colgate,Patriot,3-3,0-0,0.0,0-1,0-1,1-1,1-0,Merrimack,146,5
+147,89,Marshall,Sun Belt,3-2,0-0,0.0,0-1,0-0,0-1,3-0,East Tennessee State,159,5
+148,157,Milwaukee,Horizon,2-4,0-0,0.0,0-2,0-2,1-0,0-0,Indiana State,203,5
+149,92,Wofford,SoCon,4-3,0-0,0.0,0-2,0-0,1-1,1-0,Queens University,238,5
+150,160,Seattle U,WCC,6-2,0-0,0.0,0-0,0-0,2-1,4-1,UC San Diego,105,8
+151,159,Northern Illinois,Horizon,3-3,0-0,0.0,0-1,1-1,0-0,1-1,Dayton,220,5
+152,161,Rice,American,5-3,0-0,0.0,0-1,0-0,3-1,1-1,Lamar,173,7
+153,164,Fairfield,Metro,6-2,0-0,0.0,0-1,0-0,0-0,5-1,Bryant,188,7
+154,129,Charleston,CAA,6-3,0-0,0.0,0-0,0-1,3-2,1-0,Howard,135,7
+155,165,Tarleton State,UAC,5-2,0-0,0.0,0-1,0-0,1-0,1-1,Drake,161,4
+156,171,Marquette,Big East,4-4,0-0,0.0,0-4,0-0,0-0,4-0,Northern Illinois,53,8
+157,175,George Washington,A-10,6-2,0-0,0.0,0-0,0-1,0-1,5-0,Elon,89,7
+158,168,Yale,Ivy,6-4,0-0,0.0,0-1,0-1,3-2,2-0,Wright State,171,9
+159,172,Cal Poly,Big West,2-3,0-0,0.0,0-2,0-1,0-0,1-0,Northern Arizona,245,4
+160,130,Northwestern,Big Ten,3-3,0-1,0.0,0-0,0-2,1-1,2-0,Dayton,103,6
+161,174,UC Riverside,Big West,3-2,0-0,0.0,0-0,0-1,2-0,0-1,Denver,230,4
+162,205,Longwood,Big South,5-2,0-0,0.0,0-0,0-2,0-0,3-0,Campbell,256,5
+163,176,Grambling,SWAC,4-3,0-0,0.0,0-2,0-0,0-0,3-1,Northern Illinois,286,6
+164,177,North Carolina A&T,CAA,4-1,0-0,0.0,0-0,0-0,0-1,2-0,South Carolina State,267,3
+165,179,Alabama State,SWAC,3-4,0-0,0.0,0-1,0-1,1-1,0-0,UC Davis,307,4
+166,148,Fresno State,Pac-12,4-3,0-0,0.0,0-0,0-1,1-2,2-0,South Alabama,264,6
+167,180,Portland State,Big Sky,5-4,0-0,0.0,0-1,0-2,3-1,0-0,Southern Illinois,205,7
+168,189,Stony Brook,CAA,4-1,0-0,0.0,0-0,0-0,0-1,2-0,Lindenwood,211,3
+169,154,Georgia Tech,ACC,4-2,0-0,0.0,0-1,0-0,0-1,4-0,Eastern Kentucky,136,6
+170,181,Oral Roberts,Summit,4-3,0-0,0.0,0-0,0-3,0-0,2-0,Texas A&M-Corpus Christi,243,5
+171,121,Middle Tennessee,CUSA,4-2,0-0,0.0,0-0,0-0,0-2,3-0,Southern Illinois,207,5
+172,200,New Hampshire,Am. East,6-3,0-0,0.0,0-1,0-1,0-0,5-1,Harvard,247,8
+173,139,Oklahoma,SEC,3-3,0-0,0.0,0-1,1-1,0-0,2-1,Purdue,94,6
+174,240,Toledo,MAC,2-3,1-0,0.0,0-1,0-0,1-2,1-0,Ohio,164,5
+175,155,SE Louisiana,Southland,3-5,0-0,0.0,0-3,0-1,0-1,3-0,Northern Colorado,295,8
+176,184,UC Irvine,Big West,3-2,0-0,0.0,0-1,0-0,0-1,1-0,San José State,119,3
+177,122,Bowling Green,MAC,4-3,0-1,0.0,0-1,0-0,1-2,3-0,Georgia State,156,7
+178,186,UC San Diego,Big West,4-2,0-0,0.0,0-0,0-0,1-2,2-0,Loyola Marymount,157,5
+179,190,Northeastern,CAA,3-4,0-0,0.0,0-2,0-1,0-1,3-0,Yale,208,7
+180,239,Maryland,Big Ten,4-4,0-0,0.0,0-1,0-3,1-0,3-0,American University,91,8
+181,214,Elon,CAA,4-4,0-0,0.0,0-1,1-2,1-0,2-1,James Madison,183,8
+182,192,Kansas State,Big 12,2-4,0-0,0.0,0-3,1-0,0-0,1-1,Creighton,144,6
+183,169,Washington State,Pac-12,2-4,0-0,0.0,0-2,0-0,1-2,1-0,Sam Houston,130,6
+184,196,Sam Houston,CUSA,1-4,0-0,0.0,0-2,0-2,0-0,1-0,Pepperdine,150,5
+185,197,Central Connecticut,NEC,5-3,0-0,0.0,0-1,0-0,0-2,3-0,Quinnipiac,310,6
+186,220,UIC,MVC,5-2,1-0,0.0,0-0,0-0,0-2,4-0,Valparaiso,133,6
+187,156,Valparaiso,MVC,4-3,0-1,0.0,1-0,0-1,1-1,1-1,Purdue,166,6
+188,194,Northern Iowa,MVC,3-4,0-0,0.0,0-2,0-1,0-1,2-0,Green Bay,179,6
+189,178,Central Michigan,MAC,3-4,0-1,0.0,0-2,0-2,0-0,2-0,Youngstown State,253,6
+190,217,Cornell,Ivy,5-3,0-0,0.0,0-1,0-1,0-0,3-1,Pepperdine,197,6
+191,131,Ohio,MAC,3-3,0-1,0.0,0-1,0-0,1-1,2-1,South Alabama,180,6
+192,221,Youngstown State,Horizon,4-4,1-0,0.0,0-2,1-0,0-1,2-1,St. Bonaventure,261,7
+193,230,Troy,Sun Belt,4-4,0-0,0.0,0-2,0-0,2-1,2-1,Furman,186,8
+194,229,Northern Kentucky,Horizon,4-3,1-0,0.0,0-1,0-0,1-0,2-2,UTEP,229,6
+195,153,Massachusetts,MAC,3-3,0-1,0.0,0-0,0-1,1-1,2-1,Loyola Chicago,195,6
+196,232,La Salle,A-10,4-3,0-0,0.0,0-2,0-0,0-0,3-1,Wofford,226,6
+197,226,Abilene Christian,UAC,5-3,0-0,0.0,0-1,0-0,1-2,1-0,Pepperdine,237,5
+198,182,UMass Lowell,Am. East,5-4,0-0,0.0,0-1,0-1,1-2,3-0,Merrimack,187,8
+199,249,Mercer,SoCon,5-5,0-0,0.0,0-2,0-2,1-0,2-1,Georgia State,201,8
+200,329,Denver,WCC,2-3,0-0,0.0,0-2,0-0,0-1,1-0,Air Force,160,4
+201,211,Dayton,A-10,5-4,0-0,0.0,1-1,0-0,1-1,3-2,Memphis,108,9
+202,250,Kent State,MAC,4-3,1-0,0.0,0-0,1-1,1-1,0-1,Wyoming,212,5
+203,238,Evansville,MVC,4-3,0-0,0.0,0-2,0-0,0-1,3-0,Chicago State,269,6
+204,188,Purdue,Big Ten,4-5,0-1,0.0,0-1,0-3,1-0,3-1,Illinois State,64,9
+205,212,Kennesaw State,CUSA,6-3,0-0,0.0,0-1,0-0,0-2,4-0,Austin Peay,153,7
+206,219,Jacksonville State,CUSA,5-4,0-0,0.0,0-1,0-0,1-2,3-1,UAB,190,8
+207,237,VMI,SoCon,6-2,1-0,0.0,0-0,0-1,0-0,4-1,UNC Greensboro,326,6
+208,216,Pennsylvania,Ivy,4-3,0-0,0.0,0-1,0-0,1-1,1-1,Howard,163,5
+209,201,Pacific,WCC,6-3,0-0,0.0,0-1,0-0,0-1,4-1,Bradley,172,7
+210,204,Louisiana Tech,Sun Belt,5-4,0-0,0.0,0-1,0-2,0-0,4-1,Jacksonville State,231,8
+211,187,Hawai'i,Mountain West,3-3,0-0,0.0,0-0,0-1,1-1,2-1,Seattle U,209,6
+212,245,Indiana State,MVC,4-3,0-0,0.0,0-0,0-0,0-2,3-1,East Carolina,215,6
+213,222,South Alabama,Sun Belt,5-3,0-0,0.0,0-0,0-1,1-0,3-2,Loyola Marymount,176,7
+214,223,St. Thomas-Minnesota,Summit,4-3,0-0,0.0,0-0,0-1,0-1,3-1,Presbyterian,155,6
+215,163,Air Force,Mountain West,4-3,0-0,0.0,0-0,0-1,0-2,3-0,Loyola Chicago,336,6
+216,202,Belmont,MVC,5-4,0-0,0.0,0-0,0-1,2-3,1-0,Furman,165,7
+217,225,Howard,MEAC,4-4,0-0,0.0,0-0,1-1,0-3,2-0,Davidson,140,7
+218,247,Akron,MAC,5-3,1-0,0.0,0-0,0-0,1-2,2-1,Belmont,101,6
+219,227,Northern Colorado,Big Sky,3-2,0-0,0.0,0-1,0-0,0-0,1-1,Detroit Mercy,255,3
+220,233,Niagara,Metro,2-4,0-0,0.0,0-2,0-0,0-1,2-1,Maine,320,6
+221,268,UNC Asheville,Big South,3-4,0-0,0.0,0-1,0-1,1-2,1-0,Lipscomb,257,6
+222,209,Clemson,ACC,4-5,0-0,0.0,0-2,0-2,1-1,3-0,American University,110,9
+223,151,Purdue Fort Wayne,Horizon,4-3,0-1,0.0,0-0,0-0,0-2,3-1,Bradley,259,6
+224,110,Missouri State,CUSA,3-1,0-0,0.0,0-0,0-0,0-0,1-1,Abilene Christian,236,2
+225,242,Towson,CAA,5-4,0-0,0.0,0-0,0-1,1-3,3-0,Pennsylvania,151,8
+226,243,Drake,MVC,3-3,0-0,0.0,0-0,0-1,1-1,1-1,Charleston,182,5
+227,244,San José State,Mountain West,4-3,0-0,0.0,0-0,0-1,1-1,3-1,UC San Diego,184,7
+228,185,Florida International,CUSA,5-3,0-0,0.0,0-0,0-0,1-3,3-0,Florida Gulf Coast,193,7
+229,246,Radford,Big South,3-5,0-0,0.0,0-1,0-1,2-3,0-0,UMass Lowell,192,7
+230,191,East Carolina,American,3-2,0-0,0.0,0-0,0-0,0-1,2-1,North Carolina A&T,225,4
+231,203,Binghamton,Am. East,5-4,0-0,0.0,0-0,0-1,0-1,4-2,Lehigh,309,8
+232,173,Chattanooga,SoCon,4-4,0-0,0.0,0-1,0-1,1-0,2-2,Elon,213,7
+233,235,Jackson State,SWAC,1-6,0-0,0.0,0-5,0-0,1-0,0-1,Tulane,324,7
+234,170,Cleveland State,Horizon,4-4,0-1,0.0,0-2,0-0,0-1,2-1,Alabama A&M,304,6
+235,198,UAB,American,4-4,0-0,0.0,0-0,1-0,0-4,2-0,George Washington,170,7
+236,251,Eastern Washington,Big Sky,1-6,0-0,0.0,0-1,0-4,1-1,0-0,Utah,251,7
+237,224,Montana,Big Sky,3-4,0-0,0.0,0-0,0-2,0-2,1-0,North Dakota,277,5
+238,206,San Francisco,WCC,4-4,0-0,0.0,0-0,0-2,0-1,4-1,Radford,219,8
+239,231,UT Arlington,UAC,4-3,0-0,0.0,0-0,0-1,0-1,2-1,UT Rio Grande Valley,268,5
+240,210,Drexel,CAA,1-4,0-0,0.0,0-1,0-0,1-3,0-0,Saint Joseph's,240,5
+241,254,Long Beach State,Big West,2-4,0-0,0.0,0-1,0-0,0-3,2-0,Pacific,294,6
+242,208,Little Rock,UAC,3-4,0-0,0.0,0-2,0-0,0-1,2-1,Jacksonville,276,6
+243,252,Monmouth,CAA,1-6,0-0,0.0,0-3,0-1,0-2,1-0,Quinnipiac,198,7
+244,293,Alabama A&M,SWAC,3-3,0-0,0.0,0-1,0-0,1-0,1-2,Chattanooga,274,5
+245,257,Loyola Marymount,WCC,4-4,0-0,0.0,0-0,0-0,1-4,3-0,UC Irvine,149,8
+246,258,Northwestern State,Southland,3-4,0-0,0.0,0-3,0-0,0-0,1-1,West Florida,282,5
+247,259,Florida Gulf Coast,ASUN,4-5,0-0,0.0,0-1,0-2,1-1,1-1,Georgia State,214,7
+248,260,Cal State Northridge,Big West,2-3,0-0,0.0,0-1,0-0,0-1,1-1,Weber State,177,4
+249,261,South Dakota State,Summit,3-3,0-0,0.0,0-0,0-0,1-0,1-3,Kansas State,224,5
+250,262,Nicholls,Southland,2-4,0-0,0.0,0-2,0-0,0-2,1-0,Louisiana Tech,302,5
+251,241,Utah,Big 12,3-4,0-0,0.0,0-1,0-0,1-2,2-1,Towson,169,7
+252,193,New Haven,NEC,4-4,0-0,0.0,0-2,0-1,0-0,2-1,Lindenwood,319,6
+253,199,Lipscomb,ASUN,3-6,0-0,0.0,0-4,0-0,1-0,1-2,Belmont,232,8
+254,264,Idaho State,Big Sky,1-4,0-0,0.0,0-1,0-2,0-0,1-1,South Dakota State,278,5
+255,270,Charleston Southern,Big South,5-5,0-0,0.0,0-1,0-2,1-1,3-1,East Tennessee State,263,9
+256,284,UMBC,Am. East,5-6,0-0,0.0,0-2,0-2,0-1,3-1,Iona,299,9
+257,267,North Dakota,Summit,5-4,0-0,0.0,0-1,0-1,0-0,3-2,Green Bay,290,7
+258,183,North Florida,ASUN,3-3,0-0,0.0,0-1,0-0,0-1,1-1,California Baptist,323,4
+259,255,Hofstra,CAA,3-5,0-0,0.0,0-1,0-2,0-2,2-0,Iona,222,7
+260,253,Presbyterian,Big South,2-5,0-0,0.0,0-2,0-2,0-1,1-0,Mercer,249,6
+261,215,The Citadel,SoCon,4-3,0-0,0.0,0-0,0-1,0-1,2-1,South Carolina State,327,5
+262,213,UC Davis,Mountain West,5-3,0-0,0.0,0-0,0-0,2-0,2-3,Jacksonville State,218,7
+263,272,Bryant,Am. East,5-5,0-0,0.0,0-2,0-0,1-0,2-3,Siena,292,8
+264,274,Green Bay,Horizon,4-5,0-0,0.0,0-2,0-0,1-1,1-2,St. Thomas-Minnesota,248,7
+265,275,Marist,Metro,3-3,0-0,0.0,0-0,0-0,0-1,3-2,Bryant,250,6
+266,218,Campbell,CAA,1-5,0-0,0.0,0-1,0-2,0-1,1-1,Coastal Carolina,260,6
+267,276,Lehigh,Patriot,4-4,0-0,0.0,0-1,0-1,0-0,3-2,Cornell,254,7
+268,278,East Tennessee State,SoCon,4-4,0-0,0.0,0-1,0-1,0-1,2-1,Campbell,200,6
+269,279,Loyola Chicago,A-10,3-4,0-0,0.0,0-0,0-1,1-2,2-1,San José State,162,7
+270,207,Navy,Patriot,4-4,0-0,0.0,0-0,0-2,0-1,2-1,Pennsylvania,314,6
+271,280,Mount St. Mary's,Metro,2-4,0-0,0.0,0-2,0-0,0-1,2-1,Loyola Maryland,322,6
+272,287,IU Indianapolis,Horizon,4-4,1-0,0.0,0-0,0-2,0-1,3-1,Robert Morris,284,7
+273,256,Temple,American,3-5,0-0,0.0,0-0,0-1,1-4,2-0,Middle Tennessee,175,8
+274,228,Eastern Kentucky,UAC,5-4,0-0,0.0,0-0,0-1,1-2,0-1,Kent State,235,5
+275,269,Southeast Missouri State,OVC,3-4,0-0,0.0,0-2,0-0,0-1,1-1,Lipscomb,291,5
+276,282,Maine,Am. East,4-4,0-0,0.0,0-1,0-1,0-0,3-2,Quinnipiac,317,7
+277,266,Jacksonville,ASUN,2-5,0-0,0.0,0-3,0-1,0-0,1-1,Kansas City,279,6
+278,236,Robert Morris,Horizon,2-5,0-1,0.0,0-2,0-0,0-2,1-1,New Mexico State,242,6
+279,248,Pepperdine,WCC,4-4,0-0,0.0,0-0,0-1,0-3,2-0,Cal State Bakersfield,174,6
+280,290,Tulane,American,4-4,0-0,0.0,0-0,0-1,1-2,3-1,UT Martin,233,8
+281,263,Buffalo,MAC,3-4,0-1,0.0,0-1,0-2,0-1,1-0,Canisius,210,5
+282,277,South Dakota,Summit,6-4,0-0,0.0,0-1,0-0,0-1,3-2,Utah Tech,265,7
+283,319,Winthrop,Big South,1-4,0-0,0.0,0-1,0-0,0-2,1-1,South Carolina State,246,5
+284,234,Southern Miss,Sun Belt,4-3,0-0,0.0,0-0,0-0,1-0,2-3,Valparaiso,297,6
+285,324,Lindenwood,OVC,2-5,0-0,0.0,0-2,0-0,1-2,0-1,Missouri State,306,6
+286,286,UTSA,American,2-4,0-0,0.0,0-0,1-1,0-1,1-2,Seattle U,300,6
+287,347,Detroit Mercy,Horizon,1-4,1-0,0.0,0-1,0-0,0-1,1-2,Purdue Fort Wayne,321,5
+288,289,Weber State,Big Sky,1-5,0-0,0.0,0-1,0-1,0-2,1-1,Tarleton State,338,6
+289,291,Sacred Heart,Metro,3-4,0-0,0.0,0-2,0-0,0-0,2-2,New Hampshire,316,6
+290,292,Merrimack,Metro,2-5,0-0,0.0,0-1,0-0,0-2,2-2,Vermont,221,7
+291,294,Southern Illinois,MVC,2-4,0-0,0.0,0-0,0-0,1-2,0-2,Richmond,202,5
+292,283,Bucknell,Patriot,1-6,0-0,0.0,0-1,0-1,1-3,0-1,Akron,354,7
+293,296,New Orleans,Southland,1-5,0-0,0.0,0-2,0-1,0-0,1-2,Texas Southern,301,6
+294,271,Georgia Southern,Sun Belt,3-5,0-0,0.0,0-0,0-0,2-1,1-4,Houston Christian,280,8
+295,295,Mercyhurst,NEC,2-6,0-0,0.0,0-3,0-2,0-0,1-1,UAlbany,312,7
+296,288,Loyola Maryland,Patriot,3-5,0-0,0.0,0-1,0-2,0-1,1-1,Rider,346,6
+297,285,SIU Edwardsville,OVC,4-4,0-0,0.0,0-1,0-0,0-1,1-2,UTSA,272,5
+298,273,UNC Greensboro,SoCon,3-5,0-1,0.0,0-1,0-1,0-2,1-1,Gardner-Webb,313,6
+299,304,Canisius,Metro,3-5,0-0,0.0,0-0,0-2,0-2,2-1,Brown,364,7
+300,265,Manhattan,Metro,2-5,0-1,0.0,0-2,0-0,0-1,2-2,Maine,332,7
+301,305,Bradley,MVC,3-4,0-0,0.0,0-0,0-1,0-1,1-2,Coppin State,275,5
+302,307,Quinnipiac,Metro,3-5,0-0,0.0,0-1,0-0,0-1,2-3,Vermont,271,7
+303,281,Chicago State,NEC,2-7,0-0,0.0,0-3,0-1,0-1,2-2,Incarnate Word,328,9
+304,300,Dartmouth,Ivy,4-5,0-0,0.0,0-0,0-1,0-2,2-2,Marist,287,7
+305,298,UAlbany,Am. East,4-5,0-0,0.0,0-1,0-1,0-0,3-3,Manhattan,337,8
+306,299,Coastal Carolina,Sun Belt,2-6,0-0,0.0,0-3,0-0,0-1,1-2,South Carolina Upstate,270,7
+307,350,Delaware State,MEAC,3-4,0-0,0.0,0-0,0-1,0-1,1-2,New Haven,335,5
+308,309,Iona,Metro,3-6,0-0,0.0,0-1,0-1,0-1,3-3,Vermont,262,9
+309,311,California Baptist,Big West,1-4,0-0,0.0,0-0,0-0,1-2,0-2,Portland,334,5
+310,302,Harvard,Ivy,3-6,0-0,0.0,0-0,0-1,0-3,1-2,Holy Cross,217,7
+311,312,Kansas City,Summit,3-5,0-0,0.0,0-1,0-1,0-0,1-3,Florida A&M,303,6
+312,349,Saint Peter's,Metro,1-6,1-0,0.0,0-2,0-1,0-1,1-2,Manhattan,330,7
+313,297,South Carolina State,MEAC,3-6,0-0,0.0,0-1,0-1,0-1,2-3,Chicago State,342,8
+314,301,Long Island University,NEC,1-7,0-0,0.0,0-1,0-2,1-2,0-2,UNC Wilmington,305,8
+315,306,Georgia State,Sun Belt,2-6,0-0,0.0,0-0,0-1,0-2,2-3,Tulane,185,8
+316,308,Morehead State,OVC,3-6,0-0,0.0,0-0,0-1,0-3,1-2,IU Indianapolis,325,7
+317,303,Army,Patriot,3-5,0-0,0.0,0-1,0-0,0-0,2-4,UTSA,331,7
+318,315,West Florida,ASUN,3-7,0-0,0.0,0-2,0-0,0-2,1-3,Green Bay,315,8
+319,310,Vermont,Am. East,2-7,0-0,0.0,0-0,0-0,1-4,1-3,Fairfield,266,9
+320,314,Brown,Ivy,3-6,0-0,0.0,0-0,0-1,0-1,2-4,Lehigh,285,8
+321,355,West Georgia,UAC,2-6,0-0,0.0,0-1,0-1,0-1,1-3,Southern Indiana,344,7
+322,316,South Carolina Upstate,Big South,4-5,0-0,0.0,0-0,0-0,0-2,2-3,Georgia Southern,348,7
+323,313,Western Illinois,OVC,2-7,0-0,0.0,0-2,0-0,0-3,1-2,Canisius,353,8
+324,318,NJIT,Am. East,2-9,0-0,0.0,0-2,0-2,0-1,2-4,Navy,349,11
+325,317,Holy Cross,Patriot,1-8,0-0,0.0,0-1,0-1,0-2,1-4,Dartmouth,362,9
+326,320,UL Monroe,Sun Belt,2-8,0-0,0.0,0-3,0-2,0-1,0-2,,352,8
+327,328,Maryland Eastern Shore,MEAC,1-9,0-0,0.0,0-2,0-3,0-1,0-3,,360,9
+328,321,Tennessee State,OVC,2-4,0-0,0.0,0-3,0-1,0-0,0-0,,178,4
+329,322,Ball State,MAC,2-4,0-1,0.0,0-1,0-1,0-0,0-2,,252,4
+330,325,Incarnate Word,Southland,1-7,0-0,0.0,0-3,0-0,0-3,0-1,,333,7
+331,326,North Carolina Central,MEAC,3-3,0-0,0.0,0-1,0-1,0-0,0-1,,347,3
+332,358,Eastern Illinois,OVC,2-5,0-0,0.0,0-3,0-0,0-1,0-1,,351,5
+333,363,Florida A&M,SWAC,0-8,0-0,0.0,0-1,0-0,0-4,0-2,,365,7
+334,330,Bethune-Cookman,SWAC,1-7,0-0,-0.0,0-3,0-2,0-2,0-0,,194,7
+335,331,Austin Peay,UAC,3-3,0-0,-0.0,0-1,0-1,0-1,0-0,,199,3
+336,332,New Mexico State,CUSA,1-5,0-0,-0.0,0-0,0-1,0-3,0-1,,206,5
+337,333,Texas A&M-Corpus Christi,Southland,2-5,0-0,-0.0,0-3,0-0,0-1,0-1,,216,5
+338,334,Idaho,Big Sky,3-1,0-0,-0.0,0-1,0-0,0-0,0-0,,223,1
+339,335,Sacramento State,Big West,1-3,0-0,-0.0,0-1,0-1,0-0,0-1,,227,3
+340,336,Western Carolina,SoCon,3-4,0-0,-0.0,0-1,0-2,0-0,0-1,,228,4
+341,337,UT Rio Grande Valley,Southland,2-2,0-0,-0.0,0-0,0-1,0-0,0-1,,239,2
+342,338,Northern Arizona,Big Sky,1-4,0-0,-0.0,0-2,0-1,0-0,0-1,,241,4
+343,339,North Dakota State,Summit,2-5,0-0,-0.0,0-1,0-2,0-1,0-1,,258,5
+344,340,Southern Utah,Big Sky,3-5,0-0,-0.0,0-2,0-0,0-2,0-1,,273,5
+345,323,Oakland,Horizon,0-6,0-1,-0.0,0-3,0-2,0-0,0-1,,283,6
+346,341,Utah Tech,Big Sky,2-5,0-0,-0.0,0-2,0-2,0-0,0-1,,288,5
+347,342,Southern,SWAC,2-6,0-0,-0.0,0-4,0-1,0-1,0-0,,296,6
+348,343,Stetson,ASUN,2-6,0-0,-0.0,0-4,0-1,0-1,0-0,,298,6
+349,344,Hampton,CAA,1-4,0-0,-0.0,0-0,0-0,0-4,0-0,,308,4
+350,345,Prairie View A&M,SWAC,2-4,0-0,-0.0,0-2,0-1,0-1,0-0,,311,4
+351,346,Louisiana,Sun Belt,2-4,0-0,-0.0,0-1,0-0,0-2,0-1,,318,4
+352,348,Omaha,Summit,3-3,0-0,-0.0,0-0,0-0,0-2,0-1,,329,3
+353,351,Le Moyne,NEC,2-6,0-0,-0.0,0-2,0-0,0-0,0-4,,339,6
+354,352,Wagner,NEC,2-5,0-0,-0.0,0-2,0-3,0-0,0-0,,340,5
+355,354,Southern Indiana,OVC,2-7,0-0,-0.0,0-1,0-0,0-2,0-4,,343,7
+356,356,Texas Southern,SWAC,1-6,0-0,-0.0,0-2,0-1,0-1,0-2,,345,6
+357,357,Morgan State,MEAC,2-3,0-0,-0.0,0-0,0-0,0-0,0-3,,350,3
+358,364,Norfolk State,MEAC,2-7,0-0,-0.0,0-1,0-2,0-4,0-0,,355,7
+359,359,Mississippi Valley State,SWAC,0-4,0-0,-0.0,0-2,0-2,0-0,0-0,,356,4
+360,327,Coppin State,MEAC,2-6,0-0,-0.0,0-3,0-1,0-1,0-1,,357,6
+361,361,Gardner-Webb,Big South,2-5,0-0,-0.0,0-2,0-0,0-1,0-2,,359,5
+362,362,Alcorn State,SWAC,0-8,0-0,-0.0,0-5,0-1,0-2,0-0,,361,8
+363,353,Stonehill,NEC,2-5,0-0,-0.0,0-2,0-2,0-0,0-1,,341,5
+364,360,Rider,Metro,1-8,0-0,-0.0,0-4,0-0,0-0,0-4,,358,8
+365,365,Arkansas-Pine Bluff,SWAC,0-8,0-0,-0.0,0-6,0-0,0-1,0-1,,363,8

@@ -1,0 +1,22 @@
+{
+  "season": 2027,
+  "updated_at": "2026-12-05T02:42:20+00:00",
+  "games_through": "2026-12-03",
+  "home_court": 3.3,
+  "spread_sd": 11.7,
+  "files": {
+    "power": "cbb/power.csv",
+    "games": "cbb/games.csv",
+    "schedule": "cbb/schedule.csv",
+    "ranks": "cbb/ranks.csv",
+    "teams": "cbb/teams.csv",
+    "resume": "cbb/resume.csv",
+    "standings": "cbb/standings.csv",
+    "conferences": "cbb/conferences.csv",
+    "bracket": "cbb/bracket.csv",
+    "share_games": "cbb/games.png",
+    "share_results": "cbb/results.png",
+    "share_top25": "cbb/top25.png"
+  },
+  "share_dark": true
+}

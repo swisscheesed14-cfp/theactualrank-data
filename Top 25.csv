@@ -1,0 +1,26 @@
+rank,prev_rank,team,record,conference,sos,best_win
+1,1,Utah,13-0,Big 12,0.82,Texas Tech
+2,2,Georgia,12-1,SEC,1.23,Texas
+3,3,Texas,10-3,SEC,1.78,Tennessee
+4,4,Notre Dame,11-1,FBS Independents,0.38,Miami
+5,9,Wake Forest,12-1,ACC,0.38,Miami
+6,6,Tennessee,10-2,SEC,0.94,Alabama
+7,5,Miami,11-2,ACC,0.98,Wake Forest
+8,12,Indiana,11-2,Big Ten,0.66,USC
+9,7,Texas Tech,11-2,Big 12,0.62,Houston
+10,8,BYU,10-2,Big 12,0.82,Notre Dame
+11,10,Iowa,10-2,Big Ten,0.38,Washington
+12,11,Alabama,9-3,SEC,1.14,Kentucky
+13,13,USC,9-3,Big Ten,0.79,UCLA
+14,15,Oklahoma,8-4,SEC,1.26,Texas
+15,16,Florida,8-4,SEC,1.76,Texas
+16,17,Ole Miss,8-4,SEC,1.49,Auburn
+17,18,Auburn,8-4,SEC,1.36,Georgia
+18,19,Kentucky,8-4,SEC,1.46,Oklahoma
+19,20,Houston,9-3,Big 12,0.93,Oklahoma State
+20,21,Washington,8-4,Big Ten,0.8,Indiana
+21,22,Oklahoma State,8-4,Big 12,0.53,Oregon
+22,14,UCLA,10-3,Big Ten,0.41,Oregon
+23,23,Oregon,8-4,Big Ten,1.39,USC
+24,24,Ohio State,8-4,Big Ten,0.83,Indiana
+25,25,UTSA,11-2,American Athletic,-0.04,Texas State

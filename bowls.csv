@@ -1,0 +1,41 @@
+start_date,event,playoff,away,home,away_rank,home_rank,away_record,home_record,venue,neutral,away_score,home_score,model,draftkings,home_win
+2026-12-15T22:30:00.000Z,IS4S Salute to Veterans Bowl,False,Kennesaw State,Tulsa,110,81,6-6,7-5,Cramton Bowl,True,,,11.89,6.5,77
+2026-12-16T02:00:00.000Z,Frisco Football Classic,False,Buffalo,North Texas,71,57,9-4,8-5,Ford Center At The Star,True,,,13.48,11.5,80
+2026-12-17T00:30:00.000Z,TransPerfect San Juan Bowl,False,South Alabama,Fresno State,88,95,7-5,6-6,Hiram Bithorn Stadium,True,,,0.3,4.0,51
+2026-12-18T16:00:00.000Z,CURE Auto Insurance Boca Raton Bowl,False,UConn,Florida Atlantic,94,62,7-5,8-4,FAU Stadium,False,,,-0.46,-3.0,49
+2026-12-18T19:30:00.000Z,Union Home Mortgage Gasparilla Bowl,False,Cincinnati,Alabama,59,12,6-6,9-3,Raymond James Stadium,True,,,22.88,13.5,92
+2026-12-19T01:00:00.000Z,College Football Playoff First Round Game,True,Indiana,BYU,8,10,11-2,10-2,LaVell Edwards Stadium,False,,,3.77,1.5,59
+2026-12-19T17:00:00.000Z,College Football Playoff First Round Game,True,Iowa,Tennessee,11,6,10-2,10-2,Neyland Stadium,False,,,6.2,4.0,65
+2026-12-19T20:30:00.000Z,College Football Playoff First Round Game,True,Boise State,Texas,27,3,11-2,10-3,DKR-Texas Memorial Stadium,False,,,21.93,20.5,91
+2026-12-20T00:30:00.000Z,College Football Playoff First Round Game,True,Texas Tech,Miami,9,7,11-2,11-2,Hard Rock Stadium,False,,,5.9,7.0,64
+2026-12-21T16:00:00.000Z,Myrtle Beach Bowl,False,App State,Middle Tennessee,90,106,7-5,7-5,Brooks Stadium (SC),True,,,-1.61,-4.5,46
+2026-12-21T19:30:00.000Z,Famous Idaho Potato Bowl,False,Western Michigan,Texas State,70,55,8-4,7-5,Albertsons Stadium,True,,,12.5,12.5,78
+2026-12-22T18:30:00.000Z,Sanders Grossman Law Puerto Rico Bowl,False,Delaware,Miami (OH),118,89,6-6,8-4,Juan Ramón Loubriel Stadium,True,,,1.93,-3.0,55
+2026-12-22T22:00:00.000Z,StaffDNA Cure Bowl,False,Toledo,Georgia Southern,43,45,11-2,9-4,FBC Mortgage Stadium,True,,,4.47,7.5,61
+2026-12-23T01:30:00.000Z,Radiance Technologies Independence Bowl,False,Arizona State,Washington,56,20,6-6,8-4,Independence Stadium,True,,,4.92,5.5,62
+2026-12-23T19:00:00.000Z,AWM New Orleans Bowl,False,Louisiana,Jacksonville State,63,40,9-3,10-3,Caesars Superdome,True,,,1.91,-2.5,55
+2026-12-23T22:30:00.000Z,Lockheed Martin Armed Forces Bowl,False,UTSA,Air Force,25,50,11-2,9-3,Amon G. Carter Stadium,True,,,-4.34,7.5,39
+2026-12-24T00:30:00.000Z,San Diego County Credit Union Poinsettia Bowl,False,Stanford,Oregon State,38,72,7-5,7-5,Snapdragon Stadium,True,,,9.03,2.5,71
+2026-12-24T02:00:00.000Z,Frisco Bowl,False,Liberty,New Mexico,35,30,11-2,11-2,Ford Center At The Star,True,,,-1.51,-3.0,46
+2026-12-24T19:30:00.000Z,Isleta New Mexico Bowl,False,Wyoming,Tulane,109,107,7-5,6-6,University Stadium (NM),True,,,1.66,-2.5,54
+2026-12-25T00:00:00.000Z,Sheraton Hawaiʻi Bowl,False,San Diego State,UNLV,97,68,6-7,8-4,Clarence T.C. Ching Athletics Complex,True,,,1.59,2.5,54
+2026-12-26T17:00:00.000Z,Bad Boy Mowers Pinstripe Bowl,False,Virginia,Northwestern,49,36,7-5,7-5,Yankee Stadium,True,,,8.34,1.5,70
+2026-12-26T19:00:00.000Z,Wasabi Fenway Bowl,False,James Madison,Pittsburgh,44,60,9-3,6-6,Fenway Park,True,,,-2.0,-3.5,45
+2026-12-26T20:30:00.000Z,Duke's Mayo Bowl,False,Illinois,North Carolina,42,51,6-6,6-6,Bank of America Stadium,True,,,3.25,6.5,58
+2026-12-26T22:30:00.000Z,68 Ventures Bowl,False,Marshall,Central Michigan,82,120,7-5,6-6,Hancock Whitney Stadium,True,,,-1.31,-2.5,47
+2026-12-27T00:30:00.000Z,Cactus Bowl,False,Minnesota,UCF,53,61,6-6,6-6,Mountain America Stadium,True,,,9.84,3.5,73
+2026-12-28T19:00:00.000Z,Freedom Mortgage Military Bowl,False,Army,Virginia Tech,77,78,6-5,6-6,Navy-Marine Corps Memorial Stadium,True,,,5.83,3.5,64
+2026-12-28T22:00:00.000Z,The Onion Holiday Bowl,False,Duke,Arizona,41,26,7-5,9-3,Snapdragon Stadium,True,,,5.1,4.5,62
+2026-12-29T19:00:00.000Z,JLab Birmingham Bowl,False,East Carolina,South Carolina,74,37,7-5,6-6,Protective Stadium,True,,,17.91,12.5,87
+2026-12-29T22:30:00.000Z,Pop-Tarts Bowl,False,Oklahoma State,Clemson,21,32,8-4,8-4,Camping World Stadium,True,,,-5.54,1.5,37
+2026-12-30T02:00:00.000Z,Valero Alamo Bowl,False,Houston,Oregon,19,23,9-3,8-4,Alamodome,True,,,7.2,4.0,67
+2026-12-30T16:30:00.000Z,TaxSlayer Gator Bowl,False,Louisville,Auburn,33,17,8-4,8-4,EverBank Stadium,True,,,-2.25,7.5,44
+2026-12-30T20:00:00.000Z,Liberty Mutual Music City Bowl,False,Penn State,Kentucky,52,18,7-5,8-4,Nissan Stadium,True,,,3.98,3.0,60
+2026-12-31T17:00:00.000Z,ReliaQuest Bowl,False,Florida,Nebraska,15,34,8-4,7-5,Raymond James Stadium,True,,,0.74,-3.0,52
+2026-12-31T19:00:00.000Z,Old El Paso Sun Bowl,False,SMU,UCLA,48,22,7-5,10-3,Sun Bowl,True,,,11.79,4.5,77
+2026-12-31T20:45:00.000Z,Las Vegas Bowl,False,USC,Ole Miss,13,16,9-3,8-4,Allegiant Stadium,True,,,-0.57,-1.5,49
+2027-01-01T00:30:00.000Z,Kinder's Texas Bowl,False,Baylor,Missouri,47,29,6-6,7-5,NRG Stadium,True,,,3.41,3.0,58
+2027-01-02T17:00:00.000Z,Ethos Citrus Bowl,False,Oklahoma,Wisconsin,14,31,8-4,8-4,Camping World Stadium,True,,,-0.11,-4.0,50
+2027-01-02T20:30:00.000Z,SERVPRO First Responder Bowl,False,Memphis,Louisiana Tech,67,46,8-4,9-4,Gerald J. Ford Stadium,True,,,-5.01,-3.0,38
+2027-01-02T21:30:00.000Z,Snoop Dogg Arizona Bowl,False,Ohio,North Dakota State,85,39,8-4,10-3,Arizona Stadium,True,,,9.84,10.0,73
+2027-01-03T00:30:00.000Z,AutoZone Liberty Bowl,False,Iowa State,LSU,58,28,6-6,7-5,Simmons Bank Liberty Stadium,True,,,20.39,6.5,90

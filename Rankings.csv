@@ -1,0 +1,139 @@
+rank,prev_rank,team,record,conference,sos,best_win
+1,1,Utah,13-0,Big 12,0.82,Texas Tech
+2,2,Georgia,12-1,SEC,1.23,Texas
+3,3,Texas,10-3,SEC,1.78,Tennessee
+4,4,Notre Dame,11-1,FBS Independents,0.38,Miami
+5,9,Wake Forest,12-1,ACC,0.38,Miami
+6,6,Tennessee,10-2,SEC,0.94,Alabama
+7,5,Miami,11-2,ACC,0.98,Wake Forest
+8,12,Indiana,11-2,Big Ten,0.66,USC
+9,7,Texas Tech,11-2,Big 12,0.62,Houston
+10,8,BYU,10-2,Big 12,0.82,Notre Dame
+11,10,Iowa,10-2,Big Ten,0.38,Washington
+12,11,Alabama,9-3,SEC,1.14,Kentucky
+13,13,USC,9-3,Big Ten,0.79,UCLA
+14,15,Oklahoma,8-4,SEC,1.26,Texas
+15,16,Florida,8-4,SEC,1.76,Texas
+16,17,Ole Miss,8-4,SEC,1.49,Auburn
+17,18,Auburn,8-4,SEC,1.36,Georgia
+18,19,Kentucky,8-4,SEC,1.46,Oklahoma
+19,20,Houston,9-3,Big 12,0.93,Oklahoma State
+20,21,Washington,8-4,Big Ten,0.8,Indiana
+21,22,Oklahoma State,8-4,Big 12,0.53,Oregon
+22,14,UCLA,10-3,Big Ten,0.41,Oregon
+23,23,Oregon,8-4,Big Ten,1.39,USC
+24,24,Ohio State,8-4,Big Ten,0.83,Indiana
+25,25,UTSA,11-2,American Athletic,-0.04,Texas State
+26,26,Arizona,9-3,Big 12,0.35,Arizona State
+27,27,Boise State,11-2,Pac-12,-0.42,Texas State
+28,28,LSU,7-5,SEC,1.6,Auburn
+29,30,Missouri,7-5,SEC,1.25,Florida
+30,34,New Mexico,11-2,Mountain West,-0.74,North Dakota State
+31,31,Wisconsin,8-4,Big Ten,0.61,USC
+32,32,Clemson,8-4,ACC,0.44,South Carolina
+33,33,Louisville,8-4,ACC,0.6,Stanford
+34,36,Nebraska,7-5,Big Ten,0.53,Ohio State
+35,29,Liberty,11-2,Conference USA,-1.74,Ball State
+36,38,Northwestern,7-5,Big Ten,0.58,Illinois
+37,39,South Carolina,6-6,SEC,1.37,Tennessee
+38,40,Stanford,7-5,ACC,0.74,SMU
+39,35,North Dakota State,10-3,Mountain West,-1.07,Jacksonville State
+40,60,Jacksonville State,10-3,Conference USA,-1.19,Liberty
+41,43,Duke,7-5,ACC,0.68,Stanford
+42,44,Illinois,6-6,Big Ten,0.83,Oregon
+43,46,Toledo,11-2,Mid-American,-1.49,Western Michigan
+44,42,James Madison,9-3,Sun Belt,-1.11,Liberty
+45,66,Georgia Southern,9-4,Sun Belt,-0.4,Louisiana Tech
+46,37,Louisiana Tech,9-4,Sun Belt,-0.72,Louisiana
+47,45,Baylor,6-6,Big 12,0.98,Louisiana Tech
+48,47,SMU,7-5,ACC,0.43,Virginia
+49,48,Virginia,7-5,ACC,0.09,North Carolina
+50,50,Air Force,9-3,Mountain West,-0.87,UNLV
+51,49,North Carolina,6-6,ACC,0.88,Duke
+52,51,Penn State,7-5,Big Ten,0.06,Washington
+53,52,Minnesota,6-6,Big Ten,0.9,Iowa
+54,53,Michigan,6-6,Big Ten,0.86,Oklahoma
+55,69,Texas State,7-5,Pac-12,0.24,North Texas
+56,54,Arizona State,6-6,Big 12,0.46,UCF
+57,41,North Texas,8-5,American Athletic,0.09,Florida Atlantic
+58,55,Iowa State,6-6,Big 12,0.94,Oklahoma State
+59,56,Cincinnati,6-6,Big 12,1.21,Texas Tech
+60,57,Pittsburgh,6-6,ACC,0.11,UCF
+61,58,UCF,6-6,Big 12,0.46,BYU
+62,61,Florida Atlantic,8-4,American Athletic,-0.39,UTSA
+63,59,Louisiana,9-3,Sun Belt,-1.48,South Alabama
+64,64,Texas A&M,4-8,SEC,1.46,Arizona State
+65,63,Mississippi State,5-7,SEC,1.25,Missouri
+66,65,Arkansas,4-8,SEC,1.95,South Carolina
+67,67,Memphis,8-4,American Athletic,-0.88,UNLV
+68,68,UNLV,8-4,Mountain West,-0.86,New Mexico
+69,70,Colorado,5-7,Big 12,1.02,Houston
+70,75,Western Michigan,8-4,Mid-American,-1.05,Buffalo
+71,62,Buffalo,9-4,Mid-American,-1.0,Toledo
+72,71,Oregon State,7-5,Pac-12,-0.21,Fresno State
+73,72,West Virginia,5-7,Big 12,1.1,Virginia
+74,73,East Carolina,7-5,American Athletic,-1.07,South Florida
+75,74,TCU,5-7,Big 12,0.84,Baylor
+76,76,South Florida,7-5,American Athletic,-0.97,Army
+77,77,Army,6-5,American Athletic,-0.5,Florida Atlantic
+78,79,Virginia Tech,6-6,ACC,-0.04,Clemson
+79,80,Florida State,5-7,ACC,0.71,Virginia
+80,81,Syracuse,5-7,ACC,0.49,SMU
+81,78,Tulsa,7-5,American Athletic,-0.64,Oklahoma State
+82,82,Marshall,7-5,Sun Belt,-1.14,South Alabama
+83,83,Michigan State,4-8,Big Ten,0.99,Toledo
+84,84,Vanderbilt,4-8,SEC,1.59,Mississippi State
+85,88,Ohio,8-4,Mid-American,-1.3,Jacksonville State
+86,86,Boston College,5-7,ACC,0.41,Pittsburgh
+87,87,NC State,5-7,ACC,0.42,Louisville
+88,89,South Alabama,7-5,Sun Belt,-0.93,Ohio
+89,85,Miami (OH),8-4,Mid-American,-1.17,Western Michigan
+90,91,App State,7-5,Sun Belt,-1.35,James Madison
+91,92,UAB,6-6,American Athletic,-0.71,East Carolina
+92,94,Massachusetts,6-6,Mid-American,-1.65,Ball State
+93,95,Ball State,3-9,Mid-American,-0.79,Bowling Green
+94,93,UConn,7-5,FBS Independents,-0.93,James Madison
+95,96,Fresno State,6-6,Pac-12,-0.68,Oregon State
+96,97,Kansas State,4-8,Big 12,0.32,Tulane
+97,90,San Diego State,6-7,Pac-12,0.15,Boise State
+98,98,Navy,5-6,American Athletic,0.1,Memphis
+99,99,Utah State,5-7,Pac-12,0.2,Texas State
+100,100,Bowling Green,3-9,Mid-American,-0.94,Miami (OH)
+101,101,Eastern Michigan,5-7,Mid-American,-1.22,Massachusetts
+102,102,Georgia State,5-7,Sun Belt,-1.05,App State
+103,103,Nevada,5-7,Mountain West,-0.78,Hawai'i
+104,104,San José State,5-8,Mountain West,-0.68,Eastern Michigan
+105,105,Hawai'i,4-8,Mountain West,-1.26,Northern Illinois
+106,106,Middle Tennessee,7-5,Conference USA,-1.39,Nevada
+107,107,Tulane,6-6,American Athletic,-0.6,North Texas
+108,108,Kansas,4-8,Big 12,0.78,Baylor
+109,111,Wyoming,7-5,Mountain West,-1.03,Air Force
+110,109,Kennesaw State,6-6,Conference USA,-1.06,Middle Tennessee
+111,110,Maryland,4-8,Big Ten,0.69,Wisconsin
+112,112,Arkansas State,5-7,Sun Belt,-1.15,Georgia State
+113,113,Washington State,3-9,Pac-12,0.1,San Diego State
+114,114,Kent State,3-9,Mid-American,-1.21,Ball State
+115,115,Northern Illinois,1-11,Mountain West,-0.47,UTEP
+116,116,Purdue,3-9,Big Ten,1.77,Illinois
+117,117,California,4-8,ACC,0.72,Pittsburgh
+118,118,Delaware,6-6,Conference USA,-1.08,Coastal Carolina
+119,119,Georgia Tech,3-9,ACC,1.34,Clemson
+120,120,Central Michigan,6-6,Mid-American,-0.7,Ball State
+121,121,Rutgers,3-9,Big Ten,0.6,Penn State
+122,122,Coastal Carolina,4-8,Sun Belt,-0.6,Marshall
+123,124,Florida International,5-7,Conference USA,-1.02,Buffalo
+124,123,Colorado State,3-9,Pac-12,0.54,San Diego State
+125,125,Western Kentucky,4-8,Conference USA,-0.53,Jacksonville State
+126,126,Troy,4-8,Sun Belt,-0.81,James Madison
+127,128,Missouri State,4-8,Conference USA,-1.15,Kennesaw State
+128,127,Southern Miss,4-8,Sun Belt,-0.77,Louisiana
+129,129,Old Dominion,3-9,Sun Belt,-0.63,App State
+130,130,Temple,3-9,American Athletic,-0.7,Memphis
+131,131,New Mexico State,3-9,Conference USA,-1.11,Western Kentucky
+132,132,Rice,2-10,American Athletic,0.25,Temple
+133,133,UL Monroe,2-10,Sun Belt,-0.76,Arkansas State
+134,134,Charlotte,1-11,American Athletic,-0.26,Temple
+135,135,Akron,2-10,Mid-American,-0.34,Massachusetts
+136,136,UTEP,1-11,Mountain West,-0.31,
+137,137,Sacramento State,2-10,Mid-American,-1.44,Kent State
+138,138,Sam Houston,1-11,Conference USA,-0.85,

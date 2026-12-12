@@ -1,0 +1,12 @@
+round,slot,high_seed,high,low_seed,low,high_score,low_score,winner,event,start_date
+First round,R1-5,5,Texas,12,Boise State,,,,College Football Playoff First Round Game,2026-12-19T20:30:00.000Z
+First round,R1-8,8,BYU,9,Indiana,,,,College Football Playoff First Round Game,2026-12-19T01:00:00.000Z
+First round,R1-6,6,Tennessee,11,Iowa,,,,College Football Playoff First Round Game,2026-12-19T17:00:00.000Z
+First round,R1-7,7,Miami,10,Texas Tech,,,,College Football Playoff First Round Game,2026-12-20T00:30:00.000Z
+Quarterfinal,QF-4,4,Wake Forest,,,,,,,
+Quarterfinal,QF-1,1,Georgia,,,,,,,
+Quarterfinal,QF-3,3,Notre Dame,,,,,,,
+Quarterfinal,QF-2,2,Utah,,,,,,,
+Semifinal,SF-1,,,,,,,,,
+Semifinal,SF-2,,,,,,,,,
+Championship,F,,,,,,,,,

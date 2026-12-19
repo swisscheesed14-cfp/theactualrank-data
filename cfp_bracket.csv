@@ -1,0 +1,13 @@
+seed,team,conference,record,cfp_rank,quarter,semi,final,title
+1,Georgia,SEC,12-1,1,100.0,80.8,56.7,38.7
+2,Utah,Big 12,13-0,2,100.0,60.6,31.6,13.7
+3,Notre Dame,FBS Independents,11-1,3,100.0,64.8,36.7,16.9
+4,Wake Forest,ACC,12-1,4,100.0,40.2,12.6,5.3
+5,Texas,SEC,10-3,5,91.6,58.0,23.9,12.7
+6,Tennessee,SEC,10-2,6,65.2,23.9,10.7,3.4
+7,Miami,ACC,11-2,7,63.8,26.5,11.7,4.0
+8,BYU,Big 12,10-2,8,100.0,19.2,6.6,2.4
+9,Indiana,Big Ten,11-2,9,0.0,0.0,0.0,0.0
+10,Texas Tech,Big 12,11-2,10,36.2,12.8,4.8,1.5
+11,Iowa,Big Ten,10-2,11,34.8,11.3,4.6,1.5
+12,Boise State,Pac-12,11-2,,8.4,1.8,0.2,0.0

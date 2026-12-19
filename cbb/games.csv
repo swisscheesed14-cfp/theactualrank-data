@@ -1,0 +1,117 @@
+day,start,time_tbd,away,home,neutral,away_rank,home_rank,model,dk,home_win
+2026-12-19,2026-12-19T17:00:00.000Z,False,Seton Hall,Georgetown,False,60,96,2.1,-2.5,43
+2026-12-19,2026-12-19T17:00:00.000Z,False,Chicago State,South Dakota,False,342,252,-9.3,-9.5,79
+2026-12-19,2026-12-19T17:00:00.000Z,False,Mercyhurst,St. Bonaventure,False,304,122,-14.7,-13.5,89
+2026-12-19,2026-12-19T17:00:00.000Z,False,Syracuse,Providence,True,50,57,1.1,-4.5,46
+2026-12-19,2026-12-19T17:00:00.000Z,False,Ohio State,Kansas,True,35,3,-11.1,-5.5,83
+2026-12-19,2026-12-19T18:00:00.000Z,False,Stonehill,Massachusetts,False,336,205,-12.1,-13.5,85
+2026-12-19,2026-12-19T18:00:00.000Z,False,Ball State,Miami (OH),False,261,98,-16.8,-13.5,92
+2026-12-19,2026-12-19T18:00:00.000Z,False,Monmouth,Pennsylvania,False,226,150,-7.5,-7.5,74
+2026-12-19,2026-12-19T18:00:00.000Z,False,South Carolina,Maryland,True,88,75,-1.8,-4.5,56
+2026-12-19,2026-12-19T18:00:00.000Z,False,Rhode Island,Northeastern,False,114,204,4.1,2.5,36
+2026-12-19,2026-12-19T18:00:00.000Z,False,Murray State,Indiana State,False,59,249,16.4,16.5,8
+2026-12-19,2026-12-19T18:00:00.000Z,False,Tennessee Tech,The Citadel,False,111,322,13.4,14.5,13
+2026-12-19,2026-12-19T18:30:00.000Z,False,Eastern Michigan,Louisville,False,186,31,-20.5,-23.5,96
+2026-12-19,2026-12-19T19:00:00.000Z,False,Wright State,Temple,False,108,167,3.3,1.5,39
+2026-12-19,2026-12-19T19:00:00.000Z,False,Tarleton State,Florida Gulf Coast,False,191,227,-0.4,-5.5,51
+2026-12-19,2026-12-19T19:00:00.000Z,False,Presbyterian,Navy,False,201,315,5.1,4.5,33
+2026-12-19,2026-12-19T19:00:00.000Z,False,Coppin State,Saint Joseph's,False,356,113,-22.1,-23.5,97
+2026-12-19,2026-12-19T19:00:00.000Z,False,Mercer,Chattanooga,False,198,230,-0.8,-4.5,53
+2026-12-19,2026-12-19T19:00:00.000Z,False,Radford,UNC Wilmington,False,217,115,-10.8,-10.5,82
+2026-12-19,2026-12-19T19:00:00.000Z,False,Maryland Eastern Shore,Hampton,False,362,309,-9.7,-13.5,80
+2026-12-19,2026-12-19T19:00:00.000Z,False,Bowling Green,Akron,False,166,102,-10.4,-8.5,81
+2026-12-19,2026-12-19T19:00:00.000Z,False,Buffalo,Ohio,False,220,172,-5.7,-5.5,69
+2026-12-19,2026-12-19T19:00:00.000Z,False,West Florida,West Georgia,False,333,328,-3.3,-5.5,61
+2026-12-19,2026-12-19T19:00:00.000Z,False,Abilene Christian,Stetson,False,272,280,-2.3,1.5,58
+2026-12-19,2026-12-19T19:00:00.000Z,False,Kennesaw State,South Florida,False,144,65,-15.4,-9.5,91
+2026-12-19,2026-12-19T19:30:00.000Z,False,Kentucky,North Carolina,True,40,41,0.0,1.5,50
+2026-12-19,2026-12-19T19:30:00.000Z,False,Lafayette,Penn State,False,270,109,-15.0,-14.5,90
+2026-12-19,2026-12-19T19:30:00.000Z,False,Texas Southern,Texas State,False,332,90,-22.7,-19.5,97
+2026-12-19,2026-12-19T20:00:00.000Z,False,Eastern Illinois,Northern Illinois,False,353,208,-13.1,-13.5,87
+2026-12-19,2026-12-19T20:00:00.000Z,False,VCU,Mississippi State,True,42,39,-0.4,1.5,51
+2026-12-19,2026-12-19T20:00:00.000Z,False,Morgan State,Longwood,False,358,237,-14.8,-12.5,90
+2026-12-19,2026-12-19T20:00:00.000Z,False,Rice,Denver,False,154,202,-0.1,1.5,50
+2026-12-19,2026-12-19T20:00:00.000Z,False,Bellarmine,Austin Peay,False,254,210,-5.2,-5.5,67
+2026-12-19,2026-12-19T20:00:00.000Z,False,James Madison,Southern Miss,False,131,281,7.0,2.5,27
+2026-12-19,2026-12-19T20:00:00.000Z,False,Butler,Georgia Tech,True,76,139,10.1,7.5,19
+2026-12-19,2026-12-19T20:00:00.000Z,False,Georgia Southern,Arkansas State,False,285,136,-14.3,-13.5,89
+2026-12-19,2026-12-19T20:00:00.000Z,False,Lindenwood,Kansas City,False,275,274,-2.9,-5.5,60
+2026-12-19,2026-12-19T20:30:00.000Z,False,Towson,George Mason,True,126,91,-5.8,-5.5,69
+2026-12-19,2026-12-19T20:30:00.000Z,False,UNLV,SMU,True,104,95,-1.4,-6.5,55
+2026-12-19,2026-12-19T20:30:00.000Z,False,Alabama A&M,Tennessee State,False,314,159,-13.1,-13.5,87
+2026-12-19,2026-12-19T20:45:00.000Z,False,West Virginia,Wake Forest,True,13,72,9.8,6.5,20
+2026-12-19,2026-12-19T21:00:00.000Z,False,Wisconsin,Auburn,True,63,22,-7.6,-6.5,74
+2026-12-19,2026-12-19T21:00:00.000Z,False,Marshall,Louisiana,False,138,291,6.8,2.5,28
+2026-12-19,2026-12-19T21:00:00.000Z,False,UNC Greensboro,East Tennessee State,False,301,156,-11.4,-9.5,83
+2026-12-19,2026-12-19T21:00:00.000Z,False,App State,Louisiana Tech,False,134,206,1.9,-2.5,44
+2026-12-19,2026-12-19T21:00:00.000Z,False,Western Carolina,Furman,False,231,125,-9.4,-4.5,79
+2026-12-19,2026-12-19T21:00:00.000Z,False,UAlbany,Drexel,False,352,229,-12.0,-8.5,85
+2026-12-19,2026-12-19T21:00:00.000Z,False,Queens University,North Alabama,False,145,307,8.3,6.5,24
+2026-12-19,2026-12-19T21:30:00.000Z,False,Virginia Tech,UCF,True,53,85,3.5,2.5,38
+2026-12-19,2026-12-19T21:30:00.000Z,False,Morehead State,UNC Asheville,False,308,279,-5.0,-5.5,66
+2026-12-19,2026-12-19T21:30:00.000Z,False,New Orleans,Houston Christian,False,298,213,-8.4,-6.5,76
+2026-12-19,2026-12-19T21:30:00.000Z,False,Lamar,Texas A&M-Corpus Christi,False,160,199,-0.7,-1.5,52
+2026-12-19,2026-12-19T21:30:00.000Z,False,Coastal Carolina,Troy,False,225,195,-4.7,-1.5,65
+2026-12-19,2026-12-19T21:30:00.000Z,False,McNeese,Northwestern State,False,116,236,5.5,8.5,32
+2026-12-19,2026-12-19T21:30:00.000Z,False,Quinnipiac,UCLA,False,287,26,-29.2,-33.5,99
+2026-12-19,2026-12-19T21:30:00.000Z,False,Jacksonville,USC,False,221,24,-26.1,-27.5,99
+2026-12-19,2026-12-19T21:30:00.000Z,False,Sacramento State,Fresno State,False,243,228,-3.8,-6.5,63
+2026-12-19,2026-12-19T22:00:00.000Z,False,Wofford,Samford,False,260,193,-7.1,-4.5,73
+2026-12-19,2026-12-19T22:00:00.000Z,False,Southeast Missouri State,Lipscomb,False,296,223,-7.4,-4.5,74
+2026-12-19,2026-12-19T22:00:00.000Z,False,Nicholls,Incarnate Word,False,338,325,-3.7,-4.5,63
+2026-12-19,2026-12-19T22:00:00.000Z,False,Gonzaga,Michigan State,True,25,8,-3.7,1.5,62
+2026-12-19,2026-12-19T22:00:00.000Z,False,Holy Cross,TCU,False,355,44,-33.1,-36.5,99
+2026-12-19,2026-12-19T22:30:00.000Z,False,Stephen F. Austin,UT Rio Grande Valley,False,133,222,3.1,1.5,39
+2026-12-19,2026-12-19T22:30:00.000Z,False,Colorado,Purdue,True,79,68,-1.1,-6.5,54
+2026-12-19,2026-12-19T22:30:00.000Z,False,Old Dominion,South Alabama,False,163,240,1.6,1.5,45
+2026-12-19,2026-12-19T23:00:00.000Z,False,San Francisco,George Washington,True,142,82,-8.4,-6.5,76
+2026-12-19,2026-12-19T23:00:00.000Z,False,Dayton,Liberty,False,105,124,1.2,-1.5,46
+2026-12-19,2026-12-19T23:00:00.000Z,False,North Florida,UT Arlington,False,300,258,-6.3,-8.5,70
+2026-12-19,2026-12-19T23:00:00.000Z,False,SE Louisiana,East Texas A&M,False,297,282,-4.0,-2.5,63
+2026-12-19,2026-12-19T23:30:00.000Z,False,Arkansas,Arizona,True,23,17,-1.6,-6.5,56
+2026-12-19,2026-12-19T23:30:00.000Z,False,Xavier,Marquette,False,48,36,-4.6,-6.5,65
+2026-12-19,2026-12-20T00:00:00.000Z,False,Sam Houston,Utah,False,140,173,-0.3,-5.5,51
+2026-12-19,2026-12-20T00:00:00.000Z,False,NC State,Ole Miss,True,29,28,-0.2,-5.5,51
+2026-12-19,2026-12-20T00:30:00.000Z,False,Seattle U,Washington State,True,103,169,7.9,4.5,25
+2026-12-19,2026-12-20T01:00:00.000Z,False,Villanova,Creighton,False,73,46,-5.7,-5.5,69
+2026-12-19,2026-12-20T01:00:00.000Z,False,Wyoming,Portland,False,97,209,7.9,10.5,25
+2026-12-19,2026-12-20T01:00:00.000Z,False,Central Arkansas,Oral Roberts,False,128,218,3.5,1.5,38
+2026-12-19,2026-12-20T01:30:00.000Z,False,Utah State,Tulsa,True,18,89,11.9,12.5,15
+2026-12-19,2026-12-20T01:30:00.000Z,False,DePaul,St. John's,False,70,19,-12.3,-11.5,85
+2026-12-19,2026-12-20T02:00:00.000Z,False,Clemson,Cincinnati,True,92,20,-11.6,-7.5,84
+2026-12-19,2026-12-20T02:00:00.000Z,False,Cal State Bakersfield,Loyola Marymount,False,224,155,-6.8,-7.5,72
+2026-12-19,2026-12-20T03:00:00.000Z,False,Baylor,Washington,False,33,100,6.4,7.5,29
+2026-12-19,2026-12-20T03:00:00.000Z,False,BYU,San Diego State,True,32,71,5.2,5.5,33
+2026-12-20,2026-12-20T17:00:00.000Z,False,Siena,Colgate,False,152,207,0.4,,49
+2026-12-20,2026-12-20T17:00:00.000Z,False,Army,Rutgers,False,319,69,-25.7,,99
+2026-12-20,2026-12-20T17:00:00.000Z,False,New Haven,Boston College,False,347,87,-23.0,,98
+2026-12-20,2026-12-20T18:00:00.000Z,False,Houston,Florida State,True,2,49,12.9,,14
+2026-12-20,2026-12-20T18:00:00.000Z,False,Boston University,UMass Lowell,False,197,214,-1.5,,55
+2026-12-20,2026-12-20T18:00:00.000Z,False,Northwestern,Oklahoma State,True,107,34,-10.3,,81
+2026-12-20,2026-12-20T18:00:00.000Z,False,Delaware,Bryant,False,185,306,4.9,,34
+2026-12-20,2026-12-20T18:00:00.000Z,False,Manhattan,New Hampshire,False,312,295,-4.7,,66
+2026-12-20,2026-12-20T19:00:00.000Z,False,Lehigh,Florida International,False,250,157,-8.5,,77
+2026-12-20,2026-12-20T19:00:00.000Z,False,Niagara,Duquesne,False,335,146,-14.8,,90
+2026-12-20,2026-12-20T19:00:00.000Z,False,Idaho State,North Dakota State,False,302,263,-5.3,,67
+2026-12-20,2026-12-20T19:00:00.000Z,False,Vermont,Robert Morris,False,257,233,-3.9,,63
+2026-12-20,2026-12-20T19:00:00.000Z,False,Sacred Heart,Dartmouth,False,305,294,-4.1,,64
+2026-12-20,2026-12-20T19:00:00.000Z,False,Alcorn State,Minnesota,False,361,61,-33.1,,99
+2026-12-20,2026-12-20T19:00:00.000Z,False,Central Connecticut,Fordham,False,329,121,-16.0,,91
+2026-12-20,2026-12-20T19:00:00.000Z,False,Gardner-Webb,Georgia,False,360,55,-32.8,,99
+2026-12-20,2026-12-20T20:00:00.000Z,False,Southern,California,False,276,86,-20.1,,96
+2026-12-20,2026-12-20T20:00:00.000Z,False,Virginia,UConn,True,15,12,-0.4,,51
+2026-12-20,2026-12-20T20:00:00.000Z,False,Jackson State,Saint Louis,False,345,45,-32.1,,99
+2026-12-20,2026-12-20T21:00:00.000Z,False,Northern Kentucky,Harvard,False,266,212,-6.4,,71
+2026-12-20,2026-12-20T21:00:00.000Z,False,Bethune-Cookman,North Texas,False,170,129,-5.7,,69
+2026-12-20,2026-12-20T21:00:00.000Z,False,Marist,Tennessee,False,278,9,-30.6,,99
+2026-12-20,2026-12-20T21:00:00.000Z,False,Fairleigh Dickinson,Nebraska,False,268,10,-30.8,,99
+2026-12-20,2026-12-20T21:30:00.000Z,False,Portland State,Oregon,False,188,77,-15.4,,91
+2026-12-20,2026-12-20T22:00:00.000Z,False,Utah Tech,Cal State Fullerton,False,244,135,-10.1,,81
+2026-12-20,2026-12-20T23:00:00.000Z,False,Colorado State,Florida Atlantic,True,106,132,4.3,,36
+2026-12-20,2026-12-20T23:00:00.000Z,False,North Dakota,Montana State,False,290,119,-14.0,,88
+2026-12-20,2026-12-21T00:00:00.000Z,False,San Diego,Arizona State,False,118,81,-9.2,,78
+2026-12-20,2026-12-21T00:00:00.000Z,False,Kent State,Omaha,True,180,311,8.9,,22
+2026-12-20,2026-12-21T00:30:00.000Z,False,Illinois,Missouri,True,1,56,17.7,,6
+2026-12-20,2026-12-21T01:30:00.000Z,False,Nevada,Loyola Chicago,True,74,130,9.3,,21
+2026-12-20,2026-12-21T02:00:00.000Z,False,Howard,UTEP,False,184,151,-4.5,,65
+2026-12-20,2026-12-21T03:00:00.000Z,False,UC Irvine,Hawai'i,False,112,175,3.0,,40

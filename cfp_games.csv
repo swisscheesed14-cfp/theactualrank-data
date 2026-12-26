@@ -1,0 +1,12 @@
+round,slot,high_seed,high,low_seed,low,high_score,low_score,winner,event,start_date
+First round,R1-5,5,Texas,12,Boise State,44,18,Texas,College Football Playoff First Round Game,2026-12-19T20:30:00.000Z
+First round,R1-8,8,BYU,9,Indiana,31,21,BYU,College Football Playoff First Round Game,2026-12-19T01:00:00.000Z
+First round,R1-6,6,Tennessee,11,Iowa,24,25,Iowa,College Football Playoff First Round Game,2026-12-19T17:00:00.000Z
+First round,R1-7,7,Miami,10,Texas Tech,35,33,Miami,College Football Playoff First Round Game,2026-12-20T00:30:00.000Z
+Quarterfinal,QF-4,4,Wake Forest,5,Texas,,,,College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential,2027-01-02T01:00:00.000Z
+Quarterfinal,QF-1,1,Georgia,8,BYU,,,,College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl,2027-01-01T21:00:00.000Z
+Quarterfinal,QF-3,3,Notre Dame,11,Iowa,,,,College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic,2027-01-01T17:00:00.000Z
+Quarterfinal,QF-2,2,Utah,7,Miami,,,,College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl,2026-12-31T00:30:00.000Z
+Semifinal,SF-1,,,,,,,,,
+Semifinal,SF-2,,,,,,,,,
+Championship,F,,,,,,,,,

@@ -1,0 +1,20 @@
+start_date,away,home,away_rank,home_rank,away_score,home_score,dk_open,draftkings,model,edge,actual,total,away_ml,home_ml,forecast,event
+2026-12-28T19:00:00.000Z,Army,Virginia Tech,,,34,18,-2.5,-5.5,3.44,8.94,-16.0,42.5,-230.0,190.0,"46 F, 28 mph, Light Rain",Freedom Mortgage Military Bowl
+2026-12-28T22:00:00.000Z,Duke,Arizona,,,14,24,7.5,10.5,5.23,-5.27,10.0,50.5,310.0,-395.0,"70 F, 10 mph, Sunny",The Onion Holiday Bowl
+2026-12-29T19:00:00.000Z,East Carolina,South Carolina,,,27,35,14.5,14.0,17.69,3.69,8.0,46.5,440.0,-600.0,"51 F, 10 mph, Sunny",JLab Birmingham Bowl
+2026-12-29T22:30:00.000Z,Oklahoma State,Clemson,21,,44,21,2.5,3.0,-5.44,-8.44,-23.0,50.5,136.0,-162.0,"59 F, 10 mph, Sunny",Pop-Tarts Bowl
+2026-12-30T02:00:00.000Z,Houston,Oregon,19,23,16,38,3.0,4.5,7.02,2.52,22.0,60.5,160.0,-192.0,dome,Valero Alamo Bowl
+2026-12-30T16:30:00.000Z,Louisville,Auburn,,17,17,61,7.5,14.0,-2.0,-16.0,44.0,49.5,370.0,-485.0,"48 F, 8 mph, Mostly Cloudy",TaxSlayer Gator Bowl
+2026-12-30T20:00:00.000Z,Penn State,Kentucky,,18,27,20,3.5,1.5,4.22,2.72,-7.0,44.5,105.0,-125.0,"47 F, 0 mph, Mostly Sunny",Liberty Mutual Music City Bowl
+2026-12-31T00:30:00.000Z,Miami,Utah,7,1,18,35,-1.5,1.5,3.69,2.19,17.0,62.5,-108.0,-112.0,dome,College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl
+2026-12-31T17:00:00.000Z,Florida,Nebraska,15,,18,22,-2.5,-2.5,0.69,3.19,4.0,47.5,-135.0,114.0,"61 F, 8 mph, Sunny",ReliaQuest Bowl
+2026-12-31T19:00:00.000Z,SMU,UCLA,,22,0,30,6.5,10.5,11.87,1.37,30.0,48.5,295.0,-375.0,"59 F, 2 mph, Mostly Sunny",Old El Paso Sun Bowl
+2026-12-31T20:45:00.000Z,USC,Ole Miss,13,16,24,35,-1.5,6.5,-0.36,-6.86,11.0,69.5,200.0,-245.0,dome,Las Vegas Bowl Presented by AWM
+2027-01-01T00:30:00.000Z,Baylor,Missouri,,,28,31,3.0,2.5,3.52,1.02,3.0,44.5,120.0,-142.0,dome,Kinder's Texas Bowl
+2027-01-01T17:00:00.000Z,Iowa,Notre Dame,11,5,21,34,10.0,10.5,9.79,-0.71,13.0,43.5,310.0,-395.0,dome,College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic
+2027-01-01T21:00:00.000Z,BYU,Georgia,10,2,15,31,17.5,17.5,13.95,-3.55,16.0,49.5,625.0,-950.0,dome,College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl
+2027-01-02T01:00:00.000Z,Texas,Wake Forest,3,4,,,-3.0,-3.5,-4.94,-1.44,,45.5,-175.0,145.0,"59 F, 10 mph, Rain",College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential
+2027-01-02T17:00:00.000Z,Oklahoma,Wisconsin,14,,,,-3.0,-1.5,-0.11,1.39,,37.5,-130.0,110.0,"61 F, 5 mph, Sunny",Ethos Citrus Bowl
+2027-01-02T20:30:00.000Z,Memphis,Louisiana Tech,,,,,-8.5,-11.5,-5.07,6.43,,54.5,-440.0,340.0,"75 F, 15 mph, Mostly Sunny",SERVPRO First Responder Bowl
+2027-01-02T21:30:00.000Z,Ohio,North Dakota State,,,,,10.0,10.0,9.62,-0.38,,44.5,310.0,-395.0,"58 F, 20 mph, Chance Showers And Thunderstorms",Snoop Dogg Arizona Bowl
+2027-01-03T00:30:00.000Z,Iowa State,LSU,,,,,7.0,7.0,20.55,13.55,,52.5,225.0,-278.0,"60 F, 5 mph, Chance Rain Showers",AutoZone Liberty Bowl

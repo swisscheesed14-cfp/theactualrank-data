@@ -1,0 +1,366 @@
+team,abbreviation,color,alt_color,conference
+Siena,SIE,#037961,#eea60f,Metro
+Florida,FLA,#0021a5,#fa4616,SEC
+Iowa,IOWA,#000000,#fcd116,Big Ten
+Louisiana,UL,#ce181e,#ffffff,Sun Belt
+Purdue,PUR,#000000,#cfb991,Big Ten
+Bradley,BRAD,#b70002,#c0c0c0,MVC
+Iowa State,ISU,#822433,#fdca2f,Big 12
+Nevada,NEV,#002d62,#ffffff,Mountain West
+UC Irvine,UCI,#002B5C,#fec52e,Big West
+UC Santa Barbara,UCSB,#1e1840,#febc11,Big West
+Colorado State,CSU,#1e4d2b,#c8c372,Pac-12
+UCLA,UCLA,#2774ae,#f2a900,Big Ten
+Saint Mary's,SMC,#d80024,#003057,WCC
+California,CAL,#031522,#ffc423,ACC
+San Diego,USD,#2f99d4,#2f99d4,WCC
+Oregon State,ORST,#231f20,#d73f09,Pac-12
+Green Bay,GB,#006633,#ffffff,Horizon
+Long Beach State,LBSU,#000000,#f1f2f3,Big West
+Hawai'i,HAW,#003420,#ffffff,Mountain West
+Pacific,PAC,#F47820,#c2c3c0,WCC
+LSU,LSU,#461d7c,#fdd023,SEC
+Cal State Northridge,CSUN,#b50000,,Big West
+Purdue Fort Wayne,PFW,#00378A,#f0f0f0,Horizon
+Washington,WASH,#33006f,#e8d3a2,Big Ten
+San Francisco,SF,#22523F,#fbcd3c,WCC
+Cal Poly,CP,#1E4D2B,#eed897,Big West
+Stanford,STAN,#8c1515,#ffffff,ACC
+Arizona State,ASU,#8e0c3a,#ffc72c,Big 12
+Denver,DEN,#98002e,#a8996e,WCC
+Wisconsin,WIS,#c4012f,#ffffff,Big Ten
+Fresno State,FRES,#c41230,#13284c,Pac-12
+NC State,NCSU,#cc0000,#ffffff,ACC
+Pepperdine,PEPP,#003A72,#dc762f,WCC
+Arizona,ARIZ,#0c234b,#ab0520,Big 12
+Northeastern,NE,#CC0001,#c2c3c0,CAA
+Memphis,MEM,#004991,#8e908f,American
+Georgetown,GTWN,#110E42,#001c58,Big East
+Seton Hall,HALL,#0857B1,#8a8d8f,Big East
+UIC,UIC,#001e62,#d50032,MVC
+Lamar,LAM,#000000,#ebebeb,Southland
+Middle Tennessee,MTSU,#006db6,#ffffff,CUSA
+Pennsylvania,PENN,#082A74,#a6163d,Ivy
+Princeton,PRIN,#000000,#ff6000,Ivy
+Radford,RAD,#BC1515,#c2c3c0,Big South
+Rice,RICE,#d1d5d8,#ffffff,American
+Drexel,DREX,#020260,#ffd65a,CAA
+Campbell,CAM,#000000,,CAA
+Quinnipiac,QUIN,#041B43,,Metro
+Central Arkansas,CARK,#a7a9ac,#8e959a,UAC
+American University,AMER,#c41130,#c8102e,Patriot
+Clemson,CLEM,#f56600,#522d80,ACC
+Cornell,COR,#d60027,#101010,Ivy
+Duke,DUKE,#013088,#ffffff,ACC
+Eastern Kentucky,EKU,#660819,#f0f0f0,UAC
+Sacred Heart,SHU,#a40012,#c29472,Metro
+Southeast Missouri State,SEMO,#c8102e,#000000,OVC
+USC,USC,#9e2237,#ffcc00,Big Ten
+SIU Edwardsville,SIUE,#eb1c23,#080808,OVC
+Northern Kentucky,NKU,#ffc82e,#000000,Horizon
+Winthrop,WIN,#9e0b0e,#fdb41e,Big South
+Yale,YALE,#004a81,#286dc0,Ivy
+Binghamton,BING,#00614A,#f0f0f0,Am. East
+Alabama,ALA,#9e1632,#ffffff,SEC
+New Orleans,UNO,#005da6,#a2a9ae,Southland
+Virginia,UVA,#232d4b,#f84c1e,ACC
+Grambling,GRAM,#ee8601,#ffd10a,SWAC
+Idaho State,IDST,#ef8c00,#e9a126,Big Sky
+Illinois State,ILST,#CE1126,#ffe716,MVC
+Loyola Chicago,LUC,#9d1244,,A-10
+Marist,MRST,#e53730,#f0f0f0,Metro
+Marshall,MRSH,#00ae42,#be854c,Sun Belt
+New Hampshire,UNH,#004990,#c3c4c6,Am. East
+New Mexico State,NMSU,#891216,#000000,CUSA
+North Texas,UNT,#ffffff,#000000,American
+Northwestern State,NWST,#492F91,#ed6118,Southland
+Old Dominion,ODU,#00507d,#a1d2f1,Sun Belt
+Penn State,PSU,#00265D,#002e5c,Big Ten
+Rider,RID,#a80532,#ebebeb,Metro
+Jackson State,JKST,#123297,#b5b7ba,SWAC
+Saint Louis,SLU,#00539C,#ebebeb,A-10
+Northern Iowa,UNI,#473282,#ffffff,MVC
+North Dakota,UND,#00A26B,#c2c3c0,Summit
+Chicago State,CHST,#006700,,NEC
+Florida State,FSU,#782f40,#ceb888,ACC
+Auburn,AUB,#002b5c,#f26522,SEC
+Charleston,COFC,#7a2531,#9e8959,CAA
+UConn,CONN,#0c2340,#f1f2f3,Big East
+Delaware State,DSU,#FF3630,#009cdd,MEAC
+Duquesne,DUQ,#002D62,#b90b2e,A-10
+Eastern Washington,EWU,#a10022,#abb4bc,Big Sky
+Southern Utah,SUU,#c72026,#000000,Big Sky
+SMU,SMU,#354ca1,#cc0035,ACC
+South Carolina,SC,#73000a,#ffffff,SEC
+Saint Peter's,SPU,#004CC2,,Metro
+Syracuse,SYR,#ff6500,#000e54,ACC
+Seattle U,SEA,#BF2E1A,#c2c3c0,WCC
+Missouri State,MOST,#5F0000,#e8e8e8,CUSA
+Villanova,VILL,#00205b,#13b5ea,Big East
+VMI,VMI,#ae122a,#ffd619,SoCon
+Western Kentucky,WKU,#F32026,#b3b5b8,CUSA
+Western Michigan,WMU,#532e1f,#8b7f79,MAC
+Xavier,XAV,#21304e,#a5a7a8,Big East
+Mercer,MER,#ff7f29,#080808,SoCon
+UAlbany,ALB,#3D2777,#ffffff,Am. East
+Oregon,ORE,#007030,#fee11a,Big Ten
+Howard,HOW,#003a63,#e51937,MEAC
+Gonzaga,GONZ,#041e42,#c8102e,Pac-12
+Louisiana Tech,LT,#002d65,#d3313a,Sun Belt
+Milwaukee,MILW,#000000,#ffc20e,Horizon
+Massachusetts,MASS,#880007,,MAC
+Miami,MIA,#005030,#f47321,ACC
+Michigan,MICH,#00274c,#ffcb05,Big Ten
+Michigan State,MSU,#18453b,#ffffff,Big Ten
+Mississippi Valley State,MVSU,#005328,#cf2d34,SWAC
+Norfolk State,NORF,#0c8968,#fdb813,MEAC
+Northwestern,NU,#582c83,#ffffff,Big Ten
+Oklahoma,OU,#a32036,#ffffff,SEC
+Oklahoma State,OKST,#000000,#dddddd,Big 12
+Oral Roberts,ORU,#002462,#dac792,Summit
+Jacksonville,JAX,#00523e,,ASUN
+Montana,MONT,#751D4A,#666666,Big Sky
+Boston University,BU,#cc0000,#ffffff,Patriot
+Iona,IONA,#6f2c3e,#f0ab00,Metro
+Columbia,COLU,#174785,#004b85,Ivy
+Cal State Fullerton,CSUF,#003767,#ff8300,Big West
+Dartmouth,DART,#005730,#000000,Ivy
+Detroit Mercy,DETM,#165b9e,#d31733,Horizon
+Fordham,FOR,#830032,#909090,A-10
+Rutgers,RUTG,#d21034,#ffffff,Big Ten
+Southern Miss,USM,#FFAA3C,#ffc423,Sun Belt
+Texas State,TXST,#4e1719,#b4975a,Pac-12
+Holy Cross,HC,#0a0a0a,#080808,Patriot
+Ohio State,OSU,#ce1141,#505056,Big Ten
+Santa Clara,SCU,#690b0b,#101010,WCC
+Temple,TEM,#A80532,#a7a9ac,American
+Houston Christian,HCU,#00539c,,Southland
+Air Force,AFA,#004a7b,#ffffff,Mountain West
+Kennesaw State,KENN,#fdbb30,#000000,CUSA
+Gardner-Webb,GWEB,#c12535,#909090,Big South
+Hampton,HAMP,#0067AC,,CAA
+St. John's,SJU,#d10000,#101010,Big East
+Kent State,KENT,#003976,#efab00,MAC
+Morgan State,MORG,#014786,#f47937,MEAC
+Murray State,MUR,#002148,#000e00,MVC
+Northern Arizona,NAU,#003976,#1b3069,Big Sky
+New Mexico,UNM,#000000,#231f20,Mountain West
+Pittsburgh,PITT,#003263,#231f20,ACC
+Prairie View A&M,PV,#4d0960,,SWAC
+Boise State,BOIS,#0033a0,#fa4616,Pac-12
+Louisville,LOU,#c9001f,#000000,ACC
+Butler,BUT,#0d1361,#00a3e0,Big East
+Arkansas State,ARST,#e81018,#000000,Sun Belt
+Brown,BRWN,#411e09,#949300,Ivy
+Canisius,CAN,#004a81,#dda50f,Metro
+Lipscomb,LIP,#20366C,#f6b734,ASUN
+Dayton,DAY,#004B8D,#ffffff,A-10
+SE Louisiana,SELA,#215732,#ffc72c,Southland
+South Florida,USF,#004A36,#231f20,American
+St. Bonaventure,SBU,#70261D,,A-10
+Tennessee,TENN,#ff8200,#58595b,SEC
+Presbyterian,PRES,#194896,#990134,Big South
+Texas Tech,TTU,#000000,#da291c,Big 12
+Tulane,TULN,#006547,#468ac9,American
+Tulsa,TLSA,#003595,#d0b787,American
+VCU,VCU,#ffaf00,#000000,A-10
+Washington State,WSU,#981e32,#ffffff,Pac-12
+Wyoming,WYO,#492f24,#ffc425,Mountain West
+Youngstown State,YSU,#E51935,#690717,Horizon
+Hofstra,HOF,#00337c,#f6c934,CAA
+UL Monroe,ULM,#231F20,#b18445,Sun Belt
+Manhattan,MAN,#4f8537,#b5b7ba,Metro
+Maryland Eastern Shore,UMES,#5c2301,#b5b7ba,MEAC
+Montana State,MTST,#00205c,#bc955c,Big Sky
+North Carolina A&T,NCAT,#0505aa,#004684,CAA
+Nicholls,NICH,#C41230,#f0f0f0,Southland
+South Carolina Upstate,UPST,#008545,#000000,Big South
+Missouri,MIZ,#f1b82d,#000000,SEC
+Alcorn State,ALCN,#4b0058,#46166a,SWAC
+Bethune-Cookman,BCU,#7b1831,#e9aa12,SWAC
+Drake,DRKE,#005596,#bec0c2,MVC
+Fairleigh Dickinson,FDU,#72293c,#28334a,NEC
+South Carolina State,SCST,#7d1315,#104897,MEAC
+Sacramento State,SAC,#00573C,#cdb97d,Big West
+Stephen F. Austin,SFA,#393996,#bec0c2,Southland
+Stetson,STET,#0a5640,#56854e,ASUN
+North Carolina Central,NCCU,#880023,#c2c3c0,MEAC
+UC Riverside,UCR,#14234F,,Big West
+UNLV,UNLV,#b10202,#ffffff,Mountain West
+Vanderbilt,VAN,#000000,#231f20,SEC
+Wagner,WAG,#00483A,#ffffff,NEC
+Wichita State,WICH,#0d0a03,#ffc41e,American
+Central Michigan,CMU,#6a0032,#ffc82e,MAC
+Georgia,UGA,#ba0c2f,#ffffff,SEC
+Georgia Southern,GASO,#003775,#f0f0f0,Sun Belt
+Northern Illinois,NIU,#F1122C,#cc0000,Horizon
+Utah Valley,UVU,#004812,#e1c736,Big West
+Indiana,IU,#990000,#edebeb,Big Ten
+Loyola Maryland,L-MD,#76a7a0,#c9cbca,Patriot
+Minnesota,MINN,#5e0a2f,#fab41c,Big Ten
+Mississippi State,MSST,#5d1725,#c1c6c8,SEC
+Belmont,BEL,#182142,#c9262d,MVC
+Florida Gulf Coast,FGCU,#00885a,#076c3b,ASUN
+Arkansas-Pine Bluff,UAPB,#e0aa0f,#eaaa00,SWAC
+Buffalo,BUF,#041A9B,#ebebeb,MAC
+BYU,BYU,#003da5,#ffffff,Big 12
+Eastern Michigan,EMU,#00331b,#f0f0f0,MAC
+Florida Atlantic,FAU,#00447c,#d31245,American
+San Diego State,SDSU,#c41230,#000000,Pac-12
+Cal State Bakersfield,CSUB,#003BAB,,Big West
+Tennessee State,TNST,#171796,#f0f0f0,OVC
+Texas A&M,TA&M,#500000,#ffffff,SEC
+UTSA,UTSA,#002A5C,#f47321,American
+Toledo,TOL,#0a2240,#ffcd00,MAC
+UTEP,UTEP,#ff8200,#041e42,Mountain West
+Vermont,UVM,#154734,#ffc72c,Am. East
+Virginia Tech,VT,#630031,#cf4520,ACC
+Wake Forest,WAKE,#000000,#ceb888,ACC
+North Florida,UNF,#004B8D,#babcbe,ASUN
+George Washington,GW,#002843,#e8d2a1,A-10
+Houston,HOU,#c92a39,#ffffff,Big 12
+Illinois,ILL,#ff5f05,#13294b,Big Ten
+Utah State,USU,#00263a,#949ca1,Pac-12
+Jacksonville State,JVST,#b50500,#b5b7ba,CUSA
+Kansas State,KSU,#3c0969,#e2e3e4,Big 12
+Lafayette,LAF,#790000,#a59474,Patriot
+Maryland,MD,#D5002B,#ffcd00,Big Ten
+Miami (OH),M-OH,#a4000c,#f0f0f0,MAC
+Ohio,OHIO,#295A29,#e4bb85,MAC
+Portland,PORT,#330072,#a8b3ba,WCC
+App State,APP,#000000,#ffcd00,Sun Belt
+Eastern Illinois,EIU,#000000,#bebab9,OVC
+Long Island University,LIU,#50c9f7,#ffbf00,NEC
+Lehigh,LEH,#6c2b2a,#b69e70,Patriot
+Arkansas,ARK,#a41f35,#ffffff,SEC
+Cleveland State,CLE,#006633,#231f20,Horizon
+Central Connecticut,CCSU,#1B49A2,#d1d5d8,NEC
+Chattanooga,UTC,#00386b,#dca71d,SoCon
+Saint Joseph's,JOES,#C2071B,#101010,A-10
+Tennessee Tech,TNTC,#5A4099,#ffde00,SoCon
+UT Rio Grande Valley,RGV,#dc6000,#e1732d,Southland
+The Citadel,CIT,#002b5c,#f0f0f0,SoCon
+UAB,UAB,#054338,#ffc845,American
+UNC Wilmington,UNCW,#00665e,#ffda00,CAA
+Valparaiso,VAL,#794500,,MVC
+Monmouth,MONM,#051844,,CAA
+Coppin State,COPP,#2e3192,#ffd204,MEAC
+Texas Southern,TXSO,#860038,#ffffff,SWAC
+Furman,FUR,#582c83,#ffffff,SoCon
+George Mason,GMU,#016600,#ecb010,A-10
+Northern Colorado,UNCO,#13558D,#ffc533,Big Sky
+Indiana State,INST,#00669a,#f0f0f0,MVC
+Kansas,KU,#0051ba,#e8000d,Big 12
+Loyola Marymount,LMU,#880029,#00345b,WCC
+Morehead State,MORE,#094FA3,#fed91a,OVC
+Mount St. Mary's,MSM,#005596,#ebebeb,Metro
+Navy,NAVY,#00225b,#b5a67c,Patriot
+Niagara,NIA,#69207E,#f0f0f0,Metro
+Oakland,OAK,#04091c,#bc955c,Horizon
+Rhode Island,URI,#091f3f,#5ab3e8,A-10
+Little Rock,LR,#AD0000,#898d8f,UAC
+Bryant,BRY,#000000,#9f8343,Am. East
+Army,ARMY,#ce9c00,#231f20,Patriot
+Charleston Southern,CHSO,#2e3192,#ded090,Big South
+Colgate,COLG,#821019,#ffffff,Patriot
+South Alabama,USA,#003E7E,,Sun Belt
+TCU,TCU,#4d1979,#f1f2f3,Big 12
+Utah,UTAH,#ea002a,#ffffff,Big 12
+Weber State,WEB,#18005a,#ebebeb,Big Sky
+West Virginia,WVU,#002855,#eaaa00,Big 12
+William & Mary,W&M,#103217,#f6b220,CAA
+East Carolina,ECU,#4b1869,#f0907b,American
+Akron,AKR,#00285e,#84754e,MAC
+Alabama State,ALST,#e9a900,#0a0a0a,SWAC
+Florida A&M,FAMU,#F89728,#00843d,SWAC
+Georgia Tech,GT,#003057,#b3a369,ACC
+Colorado,COLO,#000000,#cfb87c,Big 12
+Bucknell,BUCK,#000060,#00316e,Patriot
+Harvard,HARV,#990000,#dbdbdb,Ivy
+Southern,SOU,#004B97,#ffc82d,SWAC
+Texas A&M-Corpus Christi,AMCC,#0067c5,#007f3e,Southland
+UC Davis,UCD,#002855,#c3c4c6,Mountain West
+Florida International,FIU,#091731,#c5960c,CUSA
+Bowling Green,BGSU,#2b1000,#492000,MAC
+Stony Brook,STBK,#990000,,CAA
+Evansville,EVAN,#663399,#ef6f00,MVC
+UNC Asheville,UNCA,#003da5,#ffffff,Big South
+UT Arlington,UTA,#004b7c,#f58024,UAC
+Boston College,BC,#8c2232,#dbcca6,ACC
+Providence,PROV,#000000,#a3a19e,Big East
+Wright State,WRST,#cba052,#cba052,Horizon
+Davidson,DAV,#000000,#e51837,A-10
+Cincinnati,CIN,#000000,#717073,Big 12
+North Carolina,UNC,#7bafd4,#13294b,ACC
+Charlotte,CLT,#ffffff,#cfab7a,American
+Western Carolina,WCU,#492F91,#bf9e70,SoCon
+Kentucky,UK,#0033a0,#ffffff,SEC
+Notre Dame,ND,#0c2340,#c99700,ACC
+Ball State,BALL,#DA0000,#ffffff,MAC
+UNC Greensboro,UNCG,#003559,#ffd90a,SoCon
+Kansas City,KC,#004b87,#ffc72c,Summit
+Incarnate Word,UIW,#000000,#080808,Southland
+Grand Canyon,GCU,#522398,#ffffff,Mountain West
+Creighton,CREI,#005ca9,#6cadde,Big East
+Delaware,DEL,#033594,#e8ce31,CUSA
+Southern Illinois,SIU,#85283D,#c2c3c0,MVC
+Samford,SAM,#005485,#bc0023,SoCon
+San José State,SJSU,#005893,#fdba31,Mountain West
+Western Illinois,WIU,#4e1e8a,#ffc90a,OVC
+Coastal Carolina,CCU,#007073,#876447,Sun Belt
+UCF,UCF,#000000,#b4a269,Big 12
+UMass Lowell,UML,#00529C,#cf1f2f,Am. East
+Richmond,RICH,#9e0712,#b90b2e,A-10
+Troy,TROY,#AE0210,#88898c,Sun Belt
+Abilene Christian,ACU,#592d82,#b1b3b3,UAC
+California Baptist,CBU,#000080,,Big West
+Nebraska,NEB,#d00000,#ffffff,Big Ten
+Sam Houston,SHSU,#fe5000,#000000,CUSA
+Towson,TOW,#FFC229,,CAA
+Maine,ME,#127dbe,,Am. East
+East Tennessee State,ETSU,#002d61,#ffc423,SoCon
+IU Indianapolis,IUIN,#A81F30,#d59f0f,Horizon
+Omaha,OMA,#e3193e,,Summit
+Ole Miss,MISS,#13294b,#c8102e,SEC
+NJIT,NJIT,#EE3024,#df3e2e,Am. East
+Wofford,WOF,#533B22,#f0f0f0,SoCon
+DePaul,DEP,#2d649c,#ce1125,Big East
+South Dakota,SDAK,#CD1241,#f0f0f0,Summit
+North Dakota State,NDSU,#01402A,#ffffff,Summit
+Robert Morris,RMU,#00214D,#a21d2b,Horizon
+Elon,ELON,#020303,#b59a57,CAA
+Marquette,MARQ,#003366,#ffcc00,Big East
+North Alabama,UNA,#663399,,UAC
+McNeese,MCN,#00529C,,Southland
+UMBC,UMBC,#000000,#ad860a,Am. East
+Portland State,PRST,#00311e,#ebebeb,Big Sky
+Merrimack,MRMK,#2f4f93,#e8c535,Metro
+Lindenwood,LIN,#101820,#B5A36A,OVC
+UC San Diego,UCSD,#182B49,#FFCD00,Big West
+Bellarmine,BELL,#000000,,ASUN
+Tarleton State,TAR,#000000,,UAC
+Utah Tech,UTU,#000000,,Big Sky
+James Madison,JMU,#450084,#b5a068,Sun Belt
+High Point,HPU,#b0b7bc,#ebebeb,Big South
+Liberty,LIB,#071740,#a61f21,CUSA
+UT Martin,UTM,#FF6700,#102a5c,OVC
+St. Thomas-Minnesota,STMN,#000000,,Summit
+Idaho,IDHO,#000000,#8c6e4a,Big Sky
+Texas,TEX,#c15d26,#ffffff,SEC
+East Texas A&M,ETAM,#000000,,Southland
+Southern Indiana,USI,#CF102D,#002D5D,OVC
+Stonehill,STO,#000000,,NEC
+Queens University,QUC,#192C66,#857040,ASUN
+Georgia State,GAST,#1e539a,#ebebeb,Sun Belt
+Fairfield,FAIR,#000000,#ebebeb,Metro
+Alabama A&M,AAMU,#790000,#ffffff,SWAC
+Austin Peay,APSU,#8e0b0b,,UAC
+Baylor,BAY,#154734,#ffb81c,Big 12
+Le Moyne,LEM,,,NEC
+Longwood,LONG,#003273,#9ea2a3,Big South
+West Georgia,WGA,#0033a1,#db1a21,UAC
+Mercyhurst,MERC,#000000,,NEC
+South Dakota State,SDST,#0033a0,#ffd100,Summit
+La Salle,LAS,#003356,#ffce00,A-10
+West Florida,WEST ,#087dc2,#03b186,ASUN
+New Haven,NHVN,#000000,,NEC

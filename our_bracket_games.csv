@@ -1,0 +1,12 @@
+round,slot,high_seed,high,low_seed,low,winner,pct
+First round,R1-5,5,Wake Forest,12,UTSA,Wake Forest,86.5
+First round,R1-8,8,Indiana,9,Texas Tech,Indiana,57.1
+First round,R1-6,6,Tennessee,11,Iowa,Tennessee,64.0
+First round,R1-7,7,Miami,10,BYU,Miami,67.6
+Quarterfinal,QF-4,4,Notre Dame,5,Wake Forest,Notre Dame,67.4
+Quarterfinal,QF-1,1,Utah,8,Indiana,Utah,63.7
+Quarterfinal,QF-3,3,Texas,6,Tennessee,Texas,62.3
+Quarterfinal,QF-2,2,Georgia,7,Miami,Georgia,76.3
+Semifinal,SF-1,1,Utah,4,Notre Dame,Notre Dame,38.2
+Semifinal,SF-2,2,Georgia,3,Texas,Georgia,49.2
+Championship,F,2,Georgia,4,Notre Dame,Georgia,34.6

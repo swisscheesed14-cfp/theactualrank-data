@@ -1,0 +1,77 @@
+seed,team,conference,bid,first_four,status,resume_rank,power_rank,selection
+1,Illinois,Big Ten,auto,False,,1,1,1.0
+1,Houston,Big 12,auto,False,,3,2,2.5
+1,Duke,ACC,auto,False,,8,3,5.5
+1,Michigan State,Big Ten,at-large,False,,6,5,5.5
+2,Vanderbilt,SEC,auto,False,,7,9,8.0
+2,Indiana,Big Ten,at-large,False,,2,16,9.0
+2,Texas,SEC,at-large,False,,5,13,9.0
+2,Florida,SEC,at-large,False,,9,10,9.5
+3,Kansas,Big 12,at-large,False,,16,4,10.0
+3,Virginia,ACC,at-large,False,,10,12,11.0
+3,Tennessee,SEC,at-large,False,,11,14,12.5
+3,Arizona,Big 12,at-large,False,,14,15,14.5
+4,Nebraska,Big Ten,at-large,False,,25,8,16.5
+4,Ole Miss,SEC,at-large,False,,13,21,17.0
+4,West Virginia,Big 12,at-large,False,,20,17,18.5
+4,Miami,ACC,at-large,False,,31,7,19.0
+5,UCLA,Big Ten,at-large,False,,12,27,19.5
+5,Cincinnati,Big 12,at-large,False,,24,18,21.0
+5,UConn,Big East,auto,False,,32,11,21.5
+5,St. John's,Big East,at-large,False,,22,24,23.0
+6,Louisville,ACC,at-large,False,,18,30,24.0
+6,Iowa State,Big 12,at-large,False,,43,6,24.5
+6,USC,Big Ten,at-large,False,,23,26,24.5
+6,Utah State,Pac-12,auto,False,,29,23,26.0
+7,Texas A&M,SEC,at-large,False,,21,36,28.5
+7,Gonzaga,Pac-12,at-large,False,,38,20,29.0
+7,High Point,Big South,auto,False,,17,42,29.5
+7,LSU,SEC,at-large,False,,4,55,29.5
+8,Texas Tech,Big 12,at-large,False,,40,22,31.0
+8,Oklahoma State,Big 12,at-large,False,,41,28,34.5
+8,Creighton,Big East,at-large,False,,28,41,34.5
+8,Kentucky,SEC,at-large,False,,19,52,35.5
+9,Auburn,SEC,at-large,False,,52,19,35.5
+9,Murray State,MVC,auto,False,,27,46,36.5
+9,Arkansas,SEC,at-large,False,,48,25,36.5
+9,Grand Canyon,Mountain West,auto,False,,37,38,37.5
+10,Pittsburgh,ACC,at-large,False,,15,62,38.5
+10,San Diego State,Pac-12,at-large,False,,33,47,40.0
+10,BYU,Big 12,at-large,False,,47,33,40.0
+10,Mississippi State,SEC,at-large,False,,46,37,41.5
+11,North Carolina,ACC,at-large,False,,51,35,43.0
+11,Memphis,American,auto,False,,34,63,48.5
+11,Minnesota,Big Ten,at-large,True,last four in,36,50,43.0
+11,Baylor,Big 12,at-large,True,last four in,58,32,45.0
+11,Notre Dame,ACC,at-large,True,last four in,26,65,45.5
+11,New Mexico,Mountain West,at-large,True,last four in,35,58,46.5
+12,Saint Mary's,WCC,auto,False,,45,69,57.0
+12,VCU,A-10,auto,False,,64,57,60.5
+12,Miami (OH),MAC,auto,False,,30,97,63.5
+12,Western Kentucky,CUSA,auto,False,,74,104,89.0
+13,Tennessee Tech,SoCon,auto,False,,61,119,90.0
+13,McNeese,Southland,auto,False,,87,116,101.5
+13,UNC Wilmington,CAA,auto,False,,83,121,102.0
+13,UC Irvine,Big West,auto,False,,102,103,102.5
+14,Wright State,Horizon,auto,False,,120,105,112.5
+14,Central Arkansas,UAC,auto,False,,86,140,113.0
+14,Arkansas State,Sun Belt,auto,False,,112,130,121.0
+14,Siena,Metro,auto,False,,93,162,127.5
+15,Montana State,Big Sky,auto,False,,150,115,132.5
+15,Boston University,Patriot,auto,False,,116,161,138.5
+15,Tennessee State,OVC,auto,False,,126,158,142.0
+15,St. Thomas-Minnesota,Summit,auto,False,,167,134,150.5
+16,Pennsylvania,Ivy,auto,False,,154,157,155.5
+16,Queens University,ASUN,auto,False,,178,144,161.0
+16,Bethune-Cookman,SWAC,auto,True,,255,149,202.0
+16,Fairleigh Dickinson,NEC,auto,True,,129,275,202.0
+16,Howard,MEAC,auto,True,,268,194,231.0
+16,UMass Lowell,Am. East,auto,True,,228,243,235.5
+,TCU,Big 12,,False,first four out,39,54,46.5
+,NC State,ACC,,False,first four out,62,31,46.5
+,Georgia,SEC,,False,first four out,50,48,49.0
+,Florida State,ACC,,False,first four out,53,45,49.0
+,Alabama,SEC,,False,next four out,68,34,51.0
+,Ohio State,Big Ten,,False,next four out,65,39,52.0
+,Xavier,Big East,,False,next four out,55,51,53.0
+,DePaul,Big East,,False,next four out,42,68,55.0
